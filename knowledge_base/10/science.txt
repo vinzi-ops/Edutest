@@ -1,0 +1,107 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 10 | Subject: Science
+#! Format: ## topic_name (snake_case), then one fact per line.
+#! Lines starting with #! are ignored.
+
+## chemical_reactions
+A chemical reaction is a process in which the atoms of one or more substances are rearranged to form different substances called products.
+Reactants are the substances that enter into and are altered in the course of a chemical reaction.
+Products are the new substances formed during a chemical reaction.
+The law of conservation of mass states that matter is neither created nor destroyed in a chemical reaction.
+A combination reaction is one in which two or more substances combine to form a single product.
+A decomposition reaction is the reverse of a combination reaction where a single compound breaks down into two or more simpler substances.
+Displacement reactions occur when a more reactive element displaces a less reactive element from its compound.
+Double displacement reactions involve the exchange of ions between two reactants.
+Exothermic reactions release energy in the form of heat or light to the surroundings.
+Endothermic reactions absorb energy from the surroundings during the reaction.
+Oxidation is the process of loss of electrons or gain of oxygen by a substance.
+Reduction is the process of gain of electrons or loss of oxygen by a substance.
+Redox reactions involve simultaneous oxidation and reduction processes.
+Corrosion is the process by which metallic surfaces are slowly eaten away by chemicals in the environment.
+Rancidity is the deterioration of fats and oils due to oxidation.
+
+## acids_bases_salts
+An acid is a substance that releases hydrogen ions when dissolved in water.
+A base is a substance that releases hydroxide ions when dissolved in water.
+The pH scale measures the acidity or basicity of a solution ranging from 0 to 14.
+Neutral solutions have a pH of 7, acidic solutions have pH less than 7, and basic solutions have pH greater than 7.
+Indicators are substances that change colour in the presence of acids or bases.
+Litmus is a natural indicator that turns red in acid and blue in base.
+Neutralisation is the reaction between an acid and a base to form salt and water.
+Salts are ionic compounds formed from the neutralisation of acids and bases.
+Sodium chloride or common salt is produced when hydrochloric acid reacts with sodium hydroxide.
+Strong acids and strong bases completely ionise in water.
+Weak acids and weak bases only partially ionise in water.
+The olfactory indicators methyl orange and phenolphthalein change colour depending on pH.
+Baking soda is sodium bicarbonate used as an antacid and in cooking.
+Washing soda is sodium carbonate used in cleaning agents and as a water softener.
+Bleaching powder is calcium hypochlorite used as a disinfectant and for bleaching.
+
+## metals_nonmetals
+Metals are lustrous substances that are good conductors of heat and electricity.
+Non-metals are substances that are poor conductors of heat and electricity.
+Malleability is the property of metals to be beaten into thin sheets.
+Ductility is the ability of metals to be drawn into thin wires.
+The reactivity series arranges metals in order of decreasing reactivity.
+Metals above hydrogen in the reactivity series can displace hydrogen from dilute acids.
+Ionic bonds form when electrons are transferred between metal and non-metal atoms.
+Covalent bonds form when electrons are shared between non-metal atoms.
+Aluminium is the most abundant metal in the earth's crust.
+Iron is the most widely used metal and the primary component of steel.
+Copper is an excellent conductor of electricity used widely in electrical wiring.
+Gold and silver are noble metals that resist chemical reactions.
+Sodium and potassium are highly reactive metals stored in kerosene oil.
+Mercury is the only metal that exists in liquid form at room temperature.
+Corrosion of iron is called rusting and is accelerated by moisture and oxygen.
+
+## life_processes
+Nutrition is the process by which organisms obtain and utilise food for energy and growth.
+Autotrophs are organisms that synthesise their own food from inorganic raw materials.
+Heterotrophs are organisms that depend on other organisms for their food.
+Photosynthesis is the process by which plants prepare food using sunlight carbon dioxide and water.
+Chlorophyll is the green pigment in plants that absorbs sunlight for photosynthesis.
+Respiration is the process by which living organisms break down glucose to release energy.
+Aerobic respiration occurs in the presence of oxygen and produces carbon dioxide and water.
+Anaerobic respiration occurs in the absence of oxygen and produces lactic acid or ethanol.
+Transpiration is the process by which plants lose water in the form of vapour through stomata.
+Stomata are tiny pores on the surface of leaves that control gas exchange.
+Digestion is the process of breaking down large food molecules into smaller absorbable molecules.
+Enzymes are biological catalysts that speed up chemical reactions in living organisms.
+The circulatory system transports nutrients oxygen and waste products throughout the body.
+The excretory system removes metabolic waste products from the body.
+Nephrons are the functional units of the kidney responsible for filtration.
+
+## electricity
+Electric current is the flow of electric charge through a conductor.
+The SI unit of electric current is the ampere measured using an ammeter.
+Voltage or potential difference is the work done per unit charge between two points.
+The SI unit of voltage is the volt measured using a voltmeter.
+Resistance is the opposition offered by a conductor to the flow of electric current.
+Ohm's law states that the current through a conductor is directly proportional to the voltage across it at constant temperature.
+The SI unit of resistance is the ohm represented by the symbol Ω.
+Resistors connected in series have a total resistance equal to the sum of individual resistances.
+Resistors connected in parallel have a reciprocal total resistance equal to the sum of reciprocals.
+Electric power is the rate at which electrical energy is consumed or produced.
+The SI unit of electric power is the watt.
+The heating effect of electric current is used in electric heaters and incandescent bulbs.
+Fuses are safety devices that protect electrical circuits from overloading.
+Magnetic field is produced around a current-carrying conductor.
+Electromagnetic induction is the production of electric current by changing magnetic fields.
+
+## light
+Light is a form of electromagnetic radiation that can be detected by the human eye.
+The speed of light in vacuum is approximately 3 times 10 to the power 8 metres per second.
+Reflection of light occurs when light bounces off a surface.
+The law of reflection states that the angle of incidence equals the angle of reflection.
+Refraction is the bending of light as it passes from one medium to another.
+Snell's law describes the relationship between angles of incidence and refraction.
+A concave mirror converges parallel rays of light at the focal point.
+A convex mirror diverges parallel rays of light and always forms a virtual image.
+A convex lens converges light and can form both real and virtual images.
+A concave lens diverges light and always forms a virtual image.
+The refractive index is the ratio of the speed of light in vacuum to its speed in a medium.
+Total internal reflection occurs when light travelling from a denser to rarer medium exceeds the critical angle.
+Dispersion of light is the splitting of white light into its component colours by a prism.
+The human eye uses a convex lens to form inverted real images on the retina.
+Myopia is a defect of vision corrected using a concave lens.
+Hypermetropia is a defect of vision corrected using a convex lens.

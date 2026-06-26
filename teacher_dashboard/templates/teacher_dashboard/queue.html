@@ -1,0 +1,48 @@
+{% extends 'teacher_dashboard/base.html' %}
+{% block title %}Review Queue{% endblock %}
+{% block content %}
+<div class="td-container">
+  <h1 class="td-page-title">Review Queue</h1>
+  <p class="td-page-sub">
+    {{ submissions|length }} submission{{ submissions|length|pluralize }} awaiting review.
+  </p>
+
+  {% if submissions %}
+  <div class="td-table-wrap">
+    <table class="td-table">
+      <thead>
+        <tr>
+          <th>Student</th>
+          <th>Subject</th>
+          <th>Class</th>
+          <th>Status</th>
+          <th>Submitted</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for sub in submissions %}
+        <tr>
+          <td>{{ sub.session.student_name|default:"—" }}</td>
+          <td>{{ sub.session.subject|title }}</td>
+          <td>{{ sub.session.standard }}</td>
+          <td>
+            <span class="td-badge td-badge--{{ sub.status }}">
+              {{ sub.get_status_display }}
+            </span>
+          </td>
+          <td>{{ sub.submitted_at|date:"d M, H:i" }}</td>
+          <td><a href="{% url 'teacher_dashboard:detail' sub.id %}" class="td-link">Review →</a></td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="td-empty">
+    <span class="td-empty-icon">🎉</span>
+    <p>No submissions waiting for review.</p>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

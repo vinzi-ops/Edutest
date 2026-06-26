@@ -1,0 +1,96 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 11 | Subject: Physics
+
+## units_measurement
+Physical quantities are quantities that can be measured and expressed in numbers with units.
+The International System of Units defines seven fundamental base quantities.
+The metre is the SI unit of length defined as the distance light travels in vacuum in 1 divided by 299792458 seconds.
+The kilogram is the SI unit of mass based on the Planck constant.
+The second is the SI unit of time defined by caesium atomic transitions.
+Dimensional analysis is used to check the correctness of physical equations.
+Significant figures represent the precision of a measured quantity.
+Accuracy refers to how close a measurement is to the true value.
+Precision refers to how consistent repeated measurements are with each other.
+Systematic errors are consistent repeatable errors caused by faulty equipment or technique.
+Random errors are unpredictable variations in measurements.
+Parallax error arises from observing a measurement scale at an angle.
+
+## motion_straight_line
+Kinematics is the branch of mechanics that describes motion without considering its causes.
+Displacement is the change in position of an object and is a vector quantity.
+Distance is the total path length covered and is a scalar quantity.
+Speed is the rate of change of distance and is a scalar quantity.
+Velocity is the rate of change of displacement and is a vector quantity.
+Acceleration is the rate of change of velocity with respect to time.
+Uniform motion occurs when an object covers equal distances in equal intervals of time.
+The equations of uniformly accelerated motion relate initial velocity final velocity acceleration time and displacement.
+Free fall is the motion of an object under the influence of gravity alone.
+The acceleration due to gravity near the Earth's surface is approximately 9.8 metres per second squared.
+Relative velocity is the velocity of one object with respect to another.
+
+## laws_of_motion
+Newton's first law states that a body remains at rest or in uniform motion unless acted upon by an external force.
+Inertia is the tendency of an object to resist changes in its state of motion.
+Newton's second law states that the net force on an object equals its mass times acceleration.
+Newton's third law states that every action has an equal and opposite reaction.
+Linear momentum is the product of mass and velocity of an object.
+The law of conservation of momentum states that total momentum of an isolated system remains constant.
+Impulse is the change in momentum of an object equal to force multiplied by time.
+Friction is a contact force that opposes relative motion between surfaces.
+Static friction acts on a stationary object resisting the tendency to move.
+Kinetic friction acts on a moving object opposing its motion.
+Normal force is the perpendicular force exerted by a surface on an object.
+
+## work_energy
+Work is done when a force displaces an object in the direction of the force.
+The SI unit of work is the joule equal to one newton metre.
+Energy is the capacity to do work.
+Kinetic energy is the energy possessed by an object due to its motion.
+Potential energy is the energy stored in an object due to its position or configuration.
+The work-energy theorem states that the net work done on an object equals its change in kinetic energy.
+The law of conservation of energy states that energy can neither be created nor destroyed but only converted.
+Power is the rate of doing work measured in watts.
+Elastic potential energy is stored in a stretched or compressed spring.
+Gravitational potential energy depends on mass gravitational acceleration and height.
+
+## gravitation
+Gravitation is the force of attraction between any two masses in the universe.
+Newton's law of gravitation states that the gravitational force is proportional to the product of masses and inversely proportional to the square of distance.
+The universal gravitational constant G has a value of 6.674 times 10 to the power negative 11 newton metre squared per kilogram squared.
+Weight is the gravitational force exerted on an object by the Earth.
+Escape velocity is the minimum speed needed for an object to escape Earth's gravitational field.
+Orbital velocity is the speed required for a satellite to maintain a circular orbit.
+Kepler's first law states that planets move in elliptical orbits with the Sun at one focus.
+Kepler's second law states that a planet sweeps equal areas in equal intervals of time.
+Kepler's third law relates the orbital period to the semi-major axis of the orbit.
+Geostationary satellites orbit at a height where their period matches Earth's rotation period.
+
+## waves
+A wave is a disturbance that transfers energy from one point to another without transferring matter.
+Mechanical waves require a medium for propagation.
+Electromagnetic waves can travel through vacuum and do not require a medium.
+Transverse waves have oscillations perpendicular to the direction of wave propagation.
+Longitudinal waves have oscillations parallel to the direction of wave propagation.
+The amplitude of a wave is the maximum displacement from equilibrium.
+The wavelength is the distance between two consecutive points in phase.
+The frequency is the number of complete oscillations per second measured in hertz.
+The time period is the time taken for one complete oscillation.
+The wave speed equals frequency multiplied by wavelength.
+Sound is a longitudinal mechanical wave that requires a medium for propagation.
+The speed of sound in air at 25 degrees Celsius is approximately 346 metres per second.
+Resonance occurs when the driving frequency matches the natural frequency of a system.
+Standing waves form when two identical waves travelling in opposite directions superpose.
+The Doppler effect is the change in observed frequency due to relative motion between source and observer.
+
+## thermodynamics
+Thermodynamics is the study of heat energy and its conversion to other forms of energy.
+Temperature is a measure of the average kinetic energy of molecules in a substance.
+Heat is the transfer of thermal energy between objects at different temperatures.
+The zeroth law of thermodynamics states that if two systems are in thermal equilibrium with a third they are in equilibrium with each other.
+The first law of thermodynamics is a statement of conservation of energy.
+Internal energy is the total kinetic and potential energy of all molecules in a system.
+An isothermal process occurs at constant temperature.
+An adiabatic process occurs with no heat exchange between the system and surroundings.
+The second law of thermodynamics states that heat flows naturally from hotter to cooler objects.
+Entropy is a measure of disorder or randomness in a system.
+The Carnot cycle is a theoretical thermodynamic cycle with maximum efficiency.

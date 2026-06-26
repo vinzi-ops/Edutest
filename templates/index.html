@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduTest — Online Test Platform</title>
+
+  <!-- Google Fonts: Sora (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Django static tag equivalent; adjust path if needed -->
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       PROGRESS RAIL  (signature element)
+       Floods left → right with teal as student advances
+  ════════════════════════════════════════════════ -->
+  <div class="progress-rail" id="progressRail" aria-hidden="true">
+    <div class="progress-fill" id="progressFill"></div>
+    <div class="progress-steps" id="progressSteps">
+      <span class="ps" data-step="1">Welcome</span>
+      <span class="ps" data-step="2">Standard</span>
+      <span class="ps" data-step="3">Subject</span>
+      <span class="ps" data-step="4">Mode</span>
+      <span class="ps" data-step="5">Questions</span>
+      <span class="ps" data-step="6">Results</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════
+       VIEW 1 — WELCOME / HERO
+  ════════════════════════════════════════════════ -->
+  <section class="view" id="view-welcome" data-step="1">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">For Classes 10 · 11 · 12</div>
+      <h1 class="hero-title">
+        Test what you<br />
+        <span class="accent">know.</span> Fill what you<br />
+        <span class="accent">don't.</span>
+      </h1>
+      <p class="hero-sub">
+        Adaptive tests built from your syllabus.
+        MCQ sprints or descriptive deep-dives — your call.
+      </p>
+      <button class="btn-primary btn-lg" id="btnGetStarted">
+        Get Started
+        <span class="btn-arrow">→</span>
+      </button>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">3</span><span class="stat-lbl">Standards</span></div>
+        <div class="stat"><span class="stat-num">8+</span><span class="stat-lbl">Subjects</span></div>
+        <div class="stat"><span class="stat-num">2</span><span class="stat-lbl">Test Modes</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       VIEW 2 — STANDARD SELECTION
+  ════════════════════════════════════════════════ -->
+  <section class="view" id="view-standard" data-step="2" hidden>
+    <div class="container">
+      <div class="view-header">
+        <h2 class="view-title">Select Your Standard</h2>
+        <p class="view-sub">We'll load the correct syllabus and weightages for your class.</p>
+      </div>
+      <div class="cards-grid cards-grid--3">
+        <button class="standard-card" data-std="10" aria-label="Select Class 10">
+          <span class="card-icon">🎓</span>
+          <span class="card-label">Class 10</span>
+          <span class="card-meta">CBSE / State Board</span>
+        </button>
+        <button class="standard-card" data-std="11" aria-label="Select Class 11">
+          <span class="card-icon">🔬</span>
+          <span class="card-label">Class 11</span>
+          <span class="card-meta">Science / Commerce</span>
+        </button>
+        <button class="standard-card" data-std="12" aria-label="Select Class 12">
+          <span class="card-icon">🏆</span>
+          <span class="card-label">Class 12</span>
+          <span class="card-meta">Board Exam Ready</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       VIEW 3 — SUBJECT SELECTION
+  ════════════════════════════════════════════════ -->
+  <section class="view" id="view-subject" data-step="3" hidden>
+    <div class="container">
+      <div class="view-header">
+        <button class="btn-back" id="backToStandard">← Change Standard</button>
+        <h2 class="view-title">Choose a Subject</h2>
+        <p class="view-sub" id="subjectSubtitle">Class <strong id="selectedStdLabel"></strong> — pick a subject to begin.</p>
+      </div>
+      <div class="cards-grid" id="subjectCardsContainer">
+        <!-- Populated dynamically by app.js -->
+        <div class="loading-shimmer"></div>
+        <div class="loading-shimmer"></div>
+        <div class="loading-shimmer"></div>
+        <div class="loading-shimmer"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       VIEW 4 — EXAM MODE SELECTION
+  ════════════════════════════════════════════════ -->
+  <section class="view" id="view-mode" data-step="4" hidden>
+    <div class="container">
+      <div class="view-header">
+        <button class="btn-back" id="backToSubject">← Change Subject</button>
+        <h2 class="view-title">Select Exam Mode</h2>
+        <p class="view-sub">MCQs for quick recall — Descriptive for analytical depth.</p>
+      </div>
+
+      <!-- Mode toggle -->
+      <div class="mode-toggle-wrapper">
+        <div class="mode-toggle" role="group" aria-label="Exam mode">
+          <button class="mode-btn active" id="modeMCQ" data-mode="mcq">
+            <span class="mode-icon">⚡</span>
+            <span class="mode-name">MCQ Sprint</span>
+            <span class="mode-desc">Multiple choice · Timed · Auto-scored</span>
+          </button>
+          <button class="mode-btn" id="modeDesc" data-mode="descriptive">
+            <span class="mode-icon">✍️</span>
+            <span class="mode-name">Descriptive</span>
+            <span class="mode-desc">Written answers · PDF upload · Teacher review</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Question count slider -->
+      <div class="config-panel">
+        <label class="config-label" for="qCountSlider">
+          Number of Questions:
+          <strong id="qCountDisplay">10</strong>
+        </label>
+        <input type="range" id="qCountSlider" min="5" max="30" value="10" step="5"
+               class="slider" aria-label="Number of questions" />
+        <div class="slider-ticks">
+          <span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span>
+        </div>
+      </div>
+
+      <!-- Student contact info — only needed for Descriptive mode,
+           so a verified result can actually be delivered somewhere. -->
+      <div class="config-panel" id="contactPanel" hidden>
+        <label class="config-label" for="studentName">Your Name</label>
+        <input type="text" id="studentName" class="td-text-input"
+               placeholder="e.g. example " autocomplete="name" />
+
+        <label class="config-label" for="studentEmail" style="margin-top: 14px;">
+          Your Email
+        </label>
+        <input type="email" id="studentEmail" class="td-text-input"
+               placeholder="e.g. example@example.com" autocomplete="email" />
+        <p class="contact-hint">
+          We'll send your verified result here once a teacher reviews it.
+        </p>
+      </div>
+
+      <button class="btn-primary btn-lg" id="btnStartExam">
+        Start Exam →
+      </button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       VIEW 5A — QUESTION SECTION (MCQ)
+  ════════════════════════════════════════════════ -->
+  <section class="view" id="view-mcq" data-step="5" hidden>
+    <div class="exam-header">
+      <div class="exam-meta">
+        <span id="mcqSubjectLabel" class="exam-subject"></span>
+        <span class="exam-pipe">|</span>
+        <span class="exam-mode-tag">MCQ</span>
+      </div>
+      <div class="timer-box" id="timerBox" role="timer" aria-live="polite">
+        <span class="timer-icon">⏱</span>
+        <span id="timerDisplay">30:00</span>
+      </div>
+    </div>
+
+    <div class="container exam-body">
+      <!-- Question palette -->
+      <aside class="question-palette" id="questionPalette" aria-label="Question palette">
+        <div class="palette-title">Questions</div>
+        <div class="palette-grid" id="paletteGrid"></div>
+        <div class="palette-legend">
+          <span class="leg leg--answered">Answered</span>
+          <span class="leg leg--current">Current</span>
+          <span class="leg leg--skipped">Skipped</span>
+        </div>
+      </aside>
+
+      <!-- Active question -->
+      <main class="question-area" id="questionArea">
+        <div class="question-card" id="questionCard">
+          <div class="q-header">
+            <span class="q-number" id="qNumber">Q1</span>
+            <span class="q-topic badge" id="qTopic"></span>
+            <span class="q-diff badge" id="qDiff"></span>
+          </div>
+          <p class="q-text" id="qText"></p>
+          <fieldset class="options-group" id="optionsGroup">
+            <legend class="sr-only">Answer options</legend>
+            <!-- Radio options injected here -->
+          </fieldset>
+        </div>
+
+        <div class="question-nav">
+          <button class="btn-sec" id="btnPrevQ">← Previous</button>
+          <button class="btn-sec" id="btnSkipQ">Skip</button>
+          <button class="btn-sec" id="btnNextQ">Next →</button>
+        </div>
+
+        <div class="submit-zone">
+          <button class="btn-primary btn-lg btn-submit-mcq" id="btnSubmitMCQ">
+            Submit Test
+          </button>
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       VIEW 5B — QUESTION SECTION (DESCRIPTIVE)
+       Two-stage flow: Stage 1 = writing (timed),
+       Stage 2 = PDF upload (after timer ends or
+       student clicks "Finish & Upload")
+  ════════════════════════════════════════════════ -->
+  <section class="view" id="view-descriptive" data-step="5" hidden>
+    <div class="exam-header">
+      <div class="exam-meta">
+        <span id="descSubjectLabel" class="exam-subject"></span>
+        <span class="exam-pipe">|</span>
+        <span class="exam-mode-tag exam-mode-tag--desc" id="descStageTag">Descriptive · Writing Stage</span>
+      </div>
+      <div class="timer-box" id="descTimerBox" role="timer" aria-live="polite">
+        <span class="timer-icon">⏱</span>
+        <span id="descTimerDisplay">30:00</span>
+      </div>
+    </div>
+
+    <!-- ─── STAGE 1: Writing Stage ─── -->
+    <div class="container exam-body exam-body--desc" id="descStage1">
+      <main class="desc-question-list" id="descQuestionList">
+        <!-- Descriptive questions injected here -->
+      </main>
+
+      <aside class="desc-sidebar">
+        <div class="sidebar-card">
+          <h3 class="sidebar-title">📝 Quick Notes</h3>
+          <textarea id="textNotes" class="notes-area" rows="10"
+                    placeholder="Jot down rough work, keywords, or a quick outline. Write your full answers on paper or in a document — you'll upload the final PDF next."></textarea>
+        </div>
+
+        <button class="btn-primary btn-lg" id="btnFinishWriting">
+          Finish & Upload Answer Sheet →
+        </button>
+      </aside>
+    </div>
+
+    <!-- ─── STAGE 2: Upload Stage ─── -->
+    <div class="container result-container" id="descStage2" hidden>
+      <div class="upload-stage-card">
+        <h2 class="view-title">Upload Your Answer Sheet</h2>
+        <p class="view-sub" id="uploadStageSub">
+          Writing time is complete. Upload your final answer sheet as a PDF to submit.
+        </p>
+
+        <!-- Email confirmation — populated by goToUploadStage() in app.js.
+             Shows the student exactly where their verified result will arrive,
+             so there are no surprises after submission. Hidden if no email
+             was collected (e.g. in demo/simulation mode). -->
+        <div class="email-confirm-bar" id="emailConfirmBar" hidden>
+          <span class="email-confirm-icon">📧</span>
+          <span class="email-confirm-text">
+            Your result will be sent to
+            <strong id="emailConfirmAddress"></strong>
+            once reviewed by your teacher.
+          </span>
+        </div>
+
+        <div class="sidebar-card">
+          <h3 class="sidebar-title">📎 Upload Answer Sheet</h3>
+          <div class="drop-zone" id="dropZone" role="button" tabindex="0"
+               aria-label="Drag and drop PDF or click to browse">
+            <div class="drop-icon">⬆️</div>
+            <p class="drop-text">Drag & drop PDF here</p>
+            <p class="drop-hint">or <button class="drop-browse" id="dropBrowse">browse file</button></p>
+            <input type="file" id="pdfInput" accept=".pdf" class="sr-only" aria-label="Upload PDF" />
+          </div>
+          <div class="file-preview" id="filePreview" hidden>
+            <span class="file-icon">📄</span>
+            <span class="file-name" id="fileName"></span>
+            <button class="file-remove" id="fileRemove" aria-label="Remove file">✕</button>
+          </div>
+        </div>
+
+        <button class="btn-primary btn-lg btn-submit-desc" id="btnSubmitDesc">
+          Submit Test
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       VIEW 6A — MCQ RESULTS
+  ════════════════════════════════════════════════ -->
+  <!-- ═══════════════════════════════════════════════
+       VIEW 6A — MCQ RESULTS (Redesigned)
+  ════════════════════════════════════════════════ -->
+  <section class="view" id="view-result-mcq" data-step="6" hidden>
+    <div class="container result-container">
+
+      <!-- Top header bar -->
+      <div class="result-topbar">
+        <div class="result-subject-tag" id="resultSubjectTag"></div>
+        <div class="result-timestamp" id="resultTimestamp"></div>
+      </div>
+
+      <!-- Hero row: ring + stats side by side -->
+      <div class="result-hero">
+
+        <!-- Animated score ring -->
+        <div class="score-ring" id="scoreRing" role="img" aria-label="Score ring">
+          <svg viewBox="0 0 120 120" class="ring-svg">
+            <circle class="ring-bg"   cx="60" cy="60" r="52" />
+            <circle class="ring-fill" cx="60" cy="60" r="52" id="ringFill" />
+          </svg>
+          <div class="score-inner">
+            <span class="score-pct"   id="scorePct">0%</span>
+            <span class="score-grade" id="scoreGrade">—</span>
+          </div>
+        </div>
+
+        <!-- Right side: title + 4 stat boxes -->
+        <div class="result-summary">
+          <h2 class="result-title" id="resultTitle">Well done!</h2>
+          <p  class="result-subtitle" id="resultSubtitle"></p>
+
+          <div class="result-stats">
+            <div class="rs rs--correct">
+              <span id="rsCorrect">0</span>
+              <label>Correct</label>
+            </div>
+            <div class="rs rs--wrong">
+              <span id="rsWrong">0</span>
+              <label>Wrong</label>
+            </div>
+            <div class="rs rs--skipped">
+              <span id="rsSkipped">0</span>
+              <label>Skipped</label>
+            </div>
+            <div class="rs rs--total">
+              <span id="rsTotal">0</span>
+              <label>Total</label>
+            </div>
+          </div>
+
+          <!-- Performance bar — fills proportionally to score -->
+          <div class="perf-bar-wrap" aria-hidden="true">
+            <div class="perf-bar">
+              <div class="perf-bar-fill" id="perfBarCorrect"></div>
+              <div class="perf-bar-fill perf-bar-fill--wrong"   id="perfBarWrong"></div>
+              <div class="perf-bar-fill perf-bar-fill--skipped" id="perfBarSkipped"></div>
+            </div>
+            <div class="perf-bar-legend">
+              <span class="pbl pbl--correct">■ Correct</span>
+              <span class="pbl pbl--wrong">■ Wrong</span>
+              <span class="pbl pbl--skipped">■ Skipped</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Topic-wise accuracy panel -->
+      <div class="topic-accuracy-panel" id="topicAccuracyPanel">
+        <h3 class="panel-section-title">📊 Topic-wise Accuracy</h3>
+        <div class="topic-bars" id="topicBars">
+          <!-- Injected by app.js renderMCQResult() -->
+        </div>
+      </div>
+
+      <!-- Full question review -->
+      <div class="breakdown-panel">
+        <div class="breakdown-header">
+          <h3 class="panel-section-title">📋 Question Review</h3>
+          <div class="breakdown-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="correct">✓ Correct</button>
+            <button class="filter-btn" data-filter="wrong">✗ Wrong</button>
+            <button class="filter-btn" data-filter="skipped">— Skipped</button>
+          </div>
+        </div>
+        <div class="breakdown-list" id="breakdownList">
+          <!-- Injected by app.js -->
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button class="btn-primary" id="btnRetakeTest">
+          🔄 Take Another Test
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       VIEW 6B — DESCRIPTIVE SUBMITTED (Redesigned)
+  ════════════════════════════════════════════════ -->
+  <section class="view" id="view-result-desc" data-step="6" hidden>
+    <div class="container result-container result-container--desc">
+      <div class="submitted-card">
+
+        <!-- Status icon — changes based on evaluation result -->
+        <div class="submitted-icon-wrap">
+          <div class="submitted-icon" id="submittedIcon">✅</div>
+        </div>
+
+        <h2 class="submitted-title" id="submittedTitle">Submission Successful!</h2>
+        <p  class="submitted-body"  id="submittedBody">
+          Your answers have been received and are pending review.
+          You will be notified once evaluation is complete.
+        </p>
+
+        <!-- Auto-evaluation result block (shown when engine scored it) -->
+        <div class="auto-eval-block" id="autoEvalBlock" hidden>
+          <div class="auto-eval-header">
+            <span class="auto-eval-label">🤖 Auto-Evaluation Result</span>
+            <span class="auto-eval-note" id="autoEvalNote"></span>
+          </div>
+          <div class="auto-eval-scores">
+            <div class="ae-score">
+              <span class="ae-num" id="aeScore">—</span>
+              <label>Score</label>
+            </div>
+            <div class="ae-score">
+              <span class="ae-num ae-grade" id="aeGrade">—</span>
+              <label>Grade</label>
+            </div>
+            <div class="ae-score">
+              <span class="ae-num ae-pct" id="aePct">—</span>
+              <label>Percentage</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flagged-for-review notice -->
+        <div class="flagged-notice" id="flaggedNotice" hidden>
+          <span class="flagged-icon">⚠️</span>
+          <span>Your paper has been flagged for teacher review.
+                A teacher will verify and send the final result.</span>
+        </div>
+
+        <!-- Submission info table -->
+        <div class="submission-info" id="submissionInfo"></div>
+
+        <!-- Email delivery confirmation -->
+        <div class="delivery-notice" id="deliveryNotice" hidden>
+          <span class="delivery-icon">📧</span>
+          <span id="deliveryText"></span>
+        </div>
+
+        <div class="submitted-actions">
+          <button class="btn-sec" id="btnNewTestDesc">Take Another Test</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════
+       GLOBAL MODAL — Loading / Confirm Submit
+  ════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="modalOverlay" hidden role="dialog" aria-modal="true">
+    <div class="modal" id="modal">
+      <div class="modal-spinner" id="modalSpinner" hidden>
+        <div class="spinner"></div>
+        <p class="modal-loading-text" id="modalLoadingText">Generating questions…</p>
+      </div>
+      <div class="modal-confirm" id="modalConfirm" hidden>
+        <h3 class="modal-title" id="modalTitle">Submit Test?</h3>
+        <p class="modal-body" id="modalBody">You have unanswered questions. Are you sure you want to submit?</p>
+        <div class="modal-actions">
+          <button class="btn-primary" id="modalConfirmBtn">Yes, Submit</button>
+          <button class="btn-sec" id="modalCancelBtn">Review Answers</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="alert" aria-live="assertive" hidden></div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

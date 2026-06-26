@@ -1,0 +1,130 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 11 | Subject: Biology
+
+## living_world
+Biology is the science of life that studies the structure function growth origin evolution and distribution of living organisms.
+All living organisms share fundamental characteristics including cellular organisation metabolism growth reproduction and response to stimuli.
+Taxonomy is the branch of biology concerned with the classification naming and identification of organisms.
+Binomial nomenclature is the system of giving each organism a two-part name consisting of genus and species.
+Carl Linnaeus developed the binomial nomenclature system for classifying organisms.
+The five-kingdom classification proposed by R H Whittaker divides organisms into Monera Protista Fungi Plantae and Animalia.
+The hierarchy of classification from broadest to most specific is Kingdom Phylum Class Order Family Genus and Species.
+A species is a group of organisms capable of interbreeding and producing fertile offspring.
+Viruses are acellular entities that replicate only inside living host cells.
+Biodiversity refers to the variety of life forms in a particular habitat or in the world as a whole.
+The study of classification is called systematics and the process of naming is called nomenclature.
+
+## cell_structure
+The cell is the basic structural and functional unit of all living organisms.
+Prokaryotic cells lack a membrane-bound nucleus and include bacteria and archaea.
+Eukaryotic cells have a membrane-bound nucleus and include plant and animal cells.
+The cell membrane is a phospholipid bilayer that regulates the movement of substances into and out of the cell.
+The nucleus contains the genetic material DNA and directs all cellular activities.
+Mitochondria are the sites of cellular respiration and are called the powerhouses of the cell.
+Chloroplasts are found in plant cells and are the sites of photosynthesis.
+The endoplasmic reticulum is a network of membranes involved in protein synthesis and lipid metabolism.
+Rough endoplasmic reticulum is studded with ribosomes and involved in protein synthesis.
+Smooth endoplasmic reticulum lacks ribosomes and is involved in lipid synthesis and detoxification.
+The Golgi apparatus processes and packages proteins and lipids for secretion or intracellular use.
+Lysosomes contain digestive enzymes and are involved in intracellular digestion.
+The cytoskeleton provides structural support and facilitates cell movement using microtubules and microfilaments.
+Vacuoles are membrane-bound storage organelles large in plant cells and small in animal cells.
+The cell wall is a rigid outer layer found in plant cells fungi and bacteria that provides structural support.
+
+## biomolecules
+Biomolecules are the organic molecules that are essential for life including carbohydrates proteins lipids and nucleic acids.
+Carbohydrates are made of carbon hydrogen and oxygen and serve as the primary energy source.
+Monosaccharides are the simplest carbohydrates including glucose fructose and galactose.
+Disaccharides consist of two monosaccharide units linked by a glycosidic bond such as sucrose and lactose.
+Polysaccharides are complex carbohydrates like starch glycogen and cellulose.
+Proteins are polymers of amino acids linked by peptide bonds.
+There are 20 standard amino acids used in protein synthesis.
+The primary structure of a protein is the sequence of amino acids.
+The secondary structure includes alpha helices and beta pleated sheets stabilised by hydrogen bonds.
+Tertiary structure is the three-dimensional folding of a polypeptide chain.
+Quaternary structure involves the association of two or more polypeptide chains.
+Enzymes are biological catalysts made of protein that speed up biochemical reactions.
+Lipids include fats oils phospholipids and steroids and serve as energy storage and membrane components.
+Nucleic acids DNA and RNA are polymers of nucleotides that store and transmit genetic information.
+ATP is the universal energy currency of the cell stored and released through phosphate bond hydrolysis.
+
+## cell_cycle
+The cell cycle is the series of events that lead to cell division and duplication.
+Interphase is the phase in which the cell grows and prepares for division including G1 S and G2 phases.
+In the S phase DNA replication occurs producing an exact copy of the genetic material.
+Mitosis is the type of cell division that produces two genetically identical daughter cells.
+The phases of mitosis are prophase metaphase anaphase and telophase.
+In prophase chromatin condenses into visible chromosomes and the nuclear envelope breaks down.
+In metaphase chromosomes align at the centre of the cell at the metaphase plate.
+In anaphase sister chromatids are pulled apart toward opposite poles of the cell.
+In telophase the nuclear envelope reforms around each set of chromosomes.
+Cytokinesis is the division of the cytoplasm to produce two daughter cells.
+Meiosis is the type of cell division that produces four genetically diverse haploid cells.
+Meiosis involves two rounds of division meiosis I and meiosis II.
+Crossing over during meiosis I increases genetic diversity.
+Cancer is caused by uncontrolled cell division due to mutations in genes regulating the cell cycle.
+
+## plant_physiology
+Plant physiology studies the functions and processes of plants.
+Photosynthesis converts light energy into chemical energy stored in glucose using carbon dioxide and water.
+The light-dependent reactions occur in the thylakoid membranes and produce ATP and NADPH.
+The Calvin cycle or light-independent reactions occur in the stroma and produce glucose.
+Transpiration is the loss of water vapour through stomata and drives the movement of water up the plant.
+The cohesion-tension theory explains the upward movement of water through the xylem.
+Osmosis is the movement of water from a region of low solute concentration to high solute concentration through a semipermeable membrane.
+Active transport uses ATP to move substances against their concentration gradient.
+Phloem transports organic solutes like sucrose from source to sink in the process called translocation.
+Plant growth regulators include auxins gibberellins cytokinins ethylene and abscisic acid.
+Auxins promote cell elongation and are produced at shoot tips.
+Gibberellins promote stem elongation seed germination and flowering.
+Cytokinins promote cell division and delay senescence.
+Ethylene promotes fruit ripening and is a gaseous plant hormone.
+Photoperiodism is the response of plants to the duration of light and dark periods affecting flowering.
+
+## animal_physiology
+Animal physiology studies the functions and mechanisms of animal bodies.
+The digestive system breaks down food into absorbable nutrients through mechanical and chemical digestion.
+The oesophagus transports food from the mouth to the stomach through peristalsis.
+The stomach secretes hydrochloric acid and pepsin for protein digestion.
+The small intestine is the main site of digestion and absorption with villi increasing surface area.
+The large intestine absorbs water and forms faeces.
+The circulatory system transports oxygen nutrients hormones and waste products throughout the body.
+The heart pumps blood through a closed circulatory system in mammals.
+Arteries carry oxygenated blood away from the heart at high pressure.
+Veins carry deoxygenated blood toward the heart at low pressure.
+Capillaries are thin-walled vessels where exchange of substances between blood and tissues occurs.
+Haemoglobin in red blood cells carries oxygen from the lungs to the tissues.
+The respiratory system facilitates gas exchange providing oxygen to cells and removing carbon dioxide.
+The nervous system coordinates body activities by transmitting electrical impulses.
+Neurons are the basic functional units of the nervous system.
+The endocrine system uses hormones for chemical communication and regulation of body processes.
+
+## structural_organisation
+Tissues are groups of cells with similar structure and function working together.
+Epithelial tissue lines body surfaces and cavities and serves for protection secretion and absorption.
+Connective tissue supports and binds other tissues together and includes bone cartilage and blood.
+Muscle tissue is responsible for movement and includes skeletal smooth and cardiac types.
+Nervous tissue transmits electrical impulses and is composed of neurons and glial cells.
+Organs are structures made of two or more tissue types that perform specific functions.
+Organ systems are groups of organs that work together to perform major body functions.
+The integumentary system forms the outer covering of the body and includes skin hair and nails.
+Meristematic tissue in plants consists of actively dividing cells and is found at growing tips.
+Permanent tissue in plants consists of differentiated cells that have stopped dividing.
+Parenchyma is the most common plant tissue with thin walls and is involved in photosynthesis and storage.
+Collenchyma provides mechanical support in young plants with irregular cell wall thickening.
+Sclerenchyma provides rigid mechanical support through heavily thickened lignified cell walls.
+
+## body_fluids
+Blood is a connective tissue composed of plasma red blood cells white blood cells and platelets.
+Plasma is the liquid component of blood containing water proteins hormones and dissolved substances.
+Red blood cells or erythrocytes carry oxygen using haemoglobin and lack a nucleus in mammals.
+White blood cells or leucocytes are part of the immune system and defend against pathogens.
+Platelets or thrombocytes are cell fragments involved in blood clotting.
+Lymph is the fluid derived from blood plasma that flows through the lymphatic system.
+The lymphatic system transports lymph back to the bloodstream and plays a role in immunity.
+Blood groups are classified based on the presence or absence of antigens on red blood cell surfaces.
+The ABO blood group system classifies blood into types A B AB and O.
+The Rh factor is an antigen found on red blood cells of Rh-positive individuals.
+Blood clotting is a cascade of reactions triggered by injury that forms a fibrin clot to stop bleeding.
+Haemophilia is a genetic disorder in which blood fails to clot properly.
+Plasma proteins include albumin globulins and fibrinogen and maintain osmotic pressure.

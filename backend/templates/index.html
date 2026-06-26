@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduProbe — Smart Exam Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════════════
+       NAV BAR
+  ══════════════════════════════════════════════════════════════ -->
+  <nav class="nav" id="main-nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#" onclick="App.goHome(); return false;">
+        <span class="nav__logo">EP</span>
+        <span class="nav__name">EduProbe</span>
+      </a>
+      <div class="nav__breadcrumb" id="nav-breadcrumb"></div>
+      <button class="nav__home-btn" id="nav-home-btn" onclick="App.goHome()" aria-label="Restart">
+        ↩ Start Over
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════════════════════════════
+       VIEW 1 — WELCOME / HERO
+  ══════════════════════════════════════════════════════════════ -->
+  <section class="view view--hero active" id="view-welcome" role="main">
+    <div class="hero">
+      <div class="hero__eyebrow">Smart Exam Preparation Platform</div>
+      <h1 class="hero__headline">
+        Test Yourself.<br />
+        <span class="hero__accent">Grow Sharper.</span>
+      </h1>
+      <p class="hero__sub">
+        AI-ready question generation for Classes 10, 11 &amp; 12.
+        Choose your standard, pick a subject, and start your test — right now.
+      </p>
+      <div class="hero__cta-row">
+        <button class="btn btn--primary btn--lg" onclick="App.showStandardSelect()">
+          Get Started →
+        </button>
+        <span class="hero__note">No login required &nbsp;·&nbsp; Free to use</span>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <strong>3</strong>
+          <span>Standards</span>
+        </div>
+        <div class="hero__stat">
+          <strong>4+</strong>
+          <span>Subjects</span>
+        </div>
+        <div class="hero__stat">
+          <strong>MCQ &amp; Descriptive</strong>
+          <span>Exam Modes</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__graphic" aria-hidden="true">
+      <div class="orbit">
+        <div class="orbit__ring orbit__ring--1"></div>
+        <div class="orbit__ring orbit__ring--2"></div>
+        <div class="orbit__core">📖</div>
+        <div class="orbit__dot orbit__dot--1">⚛️</div>
+        <div class="orbit__dot orbit__dot--2">🧬</div>
+        <div class="orbit__dot orbit__dot--3">📐</div>
+        <div class="orbit__dot orbit__dot--4">🧪</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       VIEW 2 — STANDARD SELECTION
+  ══════════════════════════════════════════════════════════════ -->
+  <section class="view" id="view-standard" role="main">
+    <div class="page-header">
+      <h2 class="page-header__title">Choose Your Class</h2>
+      <p class="page-header__sub">Select the standard you want to be tested on</p>
+    </div>
+    <div class="card-grid card-grid--3" id="standard-cards">
+      <!-- Injected by JS -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       VIEW 3 — SUBJECT SELECTION
+  ══════════════════════════════════════════════════════════════ -->
+  <section class="view" id="view-subject" role="main">
+    <div class="page-header">
+      <h2 class="page-header__title" id="subject-heading">Choose a Subject</h2>
+      <p class="page-header__sub">Pick the subject you want to practise today</p>
+    </div>
+    <div class="card-grid card-grid--4" id="subject-cards">
+      <!-- Injected by JS -->
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       VIEW 4 — EXAM MODE SELECTION
+  ══════════════════════════════════════════════════════════════ -->
+  <section class="view" id="view-mode" role="main">
+    <div class="page-header">
+      <h2 class="page-header__title">Choose Exam Mode</h2>
+      <p class="page-header__sub">How would you like to be tested?</p>
+    </div>
+    <div class="mode-grid">
+      <button class="mode-card" id="mode-mcq" onclick="App.selectMode('mcq')" aria-pressed="false">
+        <div class="mode-card__icon">🎯</div>
+        <h3 class="mode-card__title">Multiple Choice</h3>
+        <p class="mode-card__desc">
+          10 auto-scored questions with 4 options each.
+          Timer: <strong>15 minutes</strong>.
+          Results shown instantly.
+        </p>
+        <ul class="mode-card__features">
+          <li>✓ Auto-graded</li>
+          <li>✓ Instant score</li>
+          <li>✓ Bloom's Taxonomy aligned</li>
+        </ul>
+        <span class="mode-card__cta">Start MCQ Test →</span>
+      </button>
+
+      <button class="mode-card" id="mode-desc" onclick="App.selectMode('descriptive')" aria-pressed="false">
+        <div class="mode-card__icon">✍️</div>
+        <h3 class="mode-card__title">Descriptive</h3>
+        <p class="mode-card__desc">
+          5 open-ended questions. Write your answers or
+          upload a handwritten PDF.
+          Timer: <strong>60 minutes</strong>.
+        </p>
+        <ul class="mode-card__features">
+          <li>✓ Type or upload PDF</li>
+          <li>✓ Teacher reviewed</li>
+          <li>✓ Download receipt</li>
+        </ul>
+        <span class="mode-card__cta">Start Descriptive Test →</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       VIEW 5 — QUESTIONS
+  ══════════════════════════════════════════════════════════════ -->
+  <section class="view" id="view-questions" role="main">
+    <!-- Timer bar -->
+    <div class="exam-topbar">
+      <div class="exam-topbar__info">
+        <span id="q-progress-text">Question 1 of 10</span>
+        <span class="exam-topbar__sep">·</span>
+        <span id="q-topic-label"></span>
+      </div>
+      <div class="exam-timer" id="exam-timer" role="timer" aria-live="polite">
+        <span class="exam-timer__icon">⏱</span>
+        <span id="timer-display">15:00</span>
+      </div>
+    </div>
+
+    <!-- Progress bar -->
+    <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+      <div class="progress-bar__fill" id="progress-fill"></div>
+    </div>
+
+    <!-- Question panel -->
+    <div class="question-panel" id="question-panel">
+      <!-- Injected dynamically -->
+    </div>
+
+    <!-- Navigation -->
+    <div class="exam-nav">
+      <button class="btn btn--ghost" id="btn-prev" onclick="App.prevQuestion()" disabled>
+        ← Previous
+      </button>
+      <div class="exam-nav__dots" id="nav-dots"></div>
+      <button class="btn btn--primary" id="btn-next" onclick="App.nextQuestion()">
+        Next →
+      </button>
+    </div>
+
+    <!-- Submit button (shown on last question) -->
+    <div class="submit-row" id="submit-row" style="display:none;">
+      <button class="btn btn--danger btn--lg" onclick="App.submitTest()">
+        🏁 Submit Test
+      </button>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       VIEW 6 — RESULTS
+  ══════════════════════════════════════════════════════════════ -->
+  <section class="view" id="view-results" role="main">
+    <!-- MCQ Results -->
+    <div id="result-mcq" style="display:none;">
+      <div class="result-hero" id="result-hero-banner">
+        <div class="result-hero__emoji" id="result-emoji">🎉</div>
+        <h2 class="result-hero__title" id="result-title">Test Complete!</h2>
+        <div class="result-score" id="result-score-display">
+          <span class="result-score__num" id="score-num">0</span>
+          <span class="result-score__sep">/</span>
+          <span class="result-score__total" id="score-total">10</span>
+        </div>
+        <div class="result-pct" id="result-pct">0%</div>
+      </div>
+
+      <div class="result-breakdown">
+        <div class="result-stat result-stat--correct">
+          <strong id="r-correct">0</strong>
+          <span>Correct</span>
+        </div>
+        <div class="result-stat result-stat--wrong">
+          <strong id="r-wrong">0</strong>
+          <span>Wrong</span>
+        </div>
+        <div class="result-stat result-stat--skip">
+          <strong id="r-skip">0</strong>
+          <span>Skipped</span>
+        </div>
+      </div>
+
+      <!-- Topic-wise (will be populated) -->
+      <div class="result-topics" id="result-topics"></div>
+
+      <div class="result-actions">
+        <button class="btn btn--primary btn--lg" onclick="App.retakeTest()">
+          🔁 Retake Test
+        </button>
+        <button class="btn btn--secondary btn--lg" onclick="App.goHome()">
+          🏠 Home
+        </button>
+      </div>
+    </div>
+
+    <!-- Descriptive Submitted -->
+    <div id="result-descriptive" style="display:none;">
+      <div class="result-hero result-hero--pending">
+        <div class="result-hero__emoji">📬</div>
+        <h2 class="result-hero__title">Submission Received!</h2>
+        <p class="result-hero__sub">
+          Your descriptive answers have been submitted successfully.
+          Results will be published after teacher review.
+        </p>
+      </div>
+
+      <div class="receipt-card" id="receipt-card">
+        <h3 class="receipt-card__title">📄 Submission Receipt</h3>
+        <div class="receipt-card__grid" id="receipt-details"></div>
+        <button class="btn btn--secondary" onclick="App.downloadReceipt()">
+          ⬇ Download Receipt (PDF)
+        </button>
+      </div>
+
+      <div class="result-actions">
+        <button class="btn btn--primary btn--lg" onclick="App.goHome()">
+          🏠 Back to Home
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════════════
+       LOADING OVERLAY
+  ══════════════════════════════════════════════════════════════ -->
+  <div class="loading-overlay" id="loading-overlay" aria-live="polite" aria-label="Loading">
+    <div class="loading-spinner"></div>
+    <p class="loading-text" id="loading-text">Generating your questions…</p>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════════
+       TOAST NOTIFICATION
+  ══════════════════════════════════════════════════════════════ -->
+  <div class="toast" id="toast" role="alert" aria-live="assertive"></div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 12 | Subject: Biology
+
+## sexual_reproduction
+Sexual reproduction involves the fusion of male and female gametes to produce offspring.
+Fertilisation is the fusion of the male gamete sperm with the female gamete ovum.
+The resulting cell from fertilisation is called a zygote.
+Gametogenesis is the process of formation of gametes through meiosis.
+Spermatogenesis is the formation of sperm cells in the testes.
+Oogenesis is the formation of egg cells in the ovaries.
+In plants the male gametophyte is the pollen grain and the female gametophyte is the embryo sac.
+Pollination is the transfer of pollen from an anther to a stigma.
+Self-pollination occurs within the same flower or between flowers of the same plant.
+Cross-pollination occurs between flowers of different plants of the same species.
+Double fertilisation is unique to flowering plants where one sperm fuses with the egg and another fuses with polar nuclei.
+The ovule develops into a seed after fertilisation and the ovary develops into a fruit.
+Parturition is the process of childbirth in mammals.
+The placenta connects the developing embryo to the uterine wall for nutrient exchange.
+
+## genetics_evolution
+Genetics is the study of heredity and variation in living organisms.
+Gregor Mendel is the father of genetics having established the laws of inheritance through pea plant experiments.
+Mendel's law of segregation states that alleles segregate during gamete formation.
+Mendel's law of independent assortment states that genes for different traits assort independently.
+An allele is one of two or more alternative forms of a gene at a given locus.
+Dominant alleles are expressed in the phenotype even when only one copy is present.
+Recessive alleles are expressed only when two copies are present.
+Genotype refers to the genetic makeup of an organism.
+Phenotype refers to the observable characteristics of an organism.
+A homozygous organism has two identical alleles for a trait.
+A heterozygous organism has two different alleles for a trait.
+Chromosomal theory of inheritance links genes to chromosomes as the physical basis of heredity.
+Sex-linked traits are controlled by genes located on sex chromosomes.
+Evolution is the change in the heritable characteristics of populations over successive generations.
+Natural selection favours individuals with traits that improve survival and reproduction in a given environment.
+Darwin's theory of evolution by natural selection explains how species change over time.
+The Hardy-Weinberg principle describes allele frequency stability in an ideal non-evolving population.
+Mutation is a change in the DNA sequence and is the ultimate source of genetic variation.
+
+## molecular_basis
+DNA is the molecule that carries genetic information in most organisms.
+DNA has a double helix structure with two complementary strands running antiparallel.
+The four nitrogenous bases in DNA are adenine thymine guanine and cytosine.
+Adenine pairs with thymine and guanine pairs with cytosine through hydrogen bonds.
+RNA is similar to DNA but is single-stranded and contains uracil instead of thymine.
+DNA replication is the process by which a DNA molecule makes a copy of itself.
+The process is semiconservative meaning each new double helix contains one old and one new strand.
+DNA polymerase is the enzyme that synthesises new DNA strands by adding nucleotides.
+Transcription is the process of synthesising RNA from a DNA template.
+RNA polymerase catalyses the synthesis of mRNA during transcription.
+Translation is the process of synthesising protein from an mRNA template.
+The genetic code is the set of rules by which information in mRNA is translated into amino acids.
+A codon is a sequence of three nucleotides in mRNA that codes for a specific amino acid.
+The start codon AUG initiates translation and codes for methionine.
+A stop codon signals the end of protein synthesis.
+Ribosomes are the sites of protein synthesis.
+Gene expression includes both transcription and translation.
+Mutations can be point mutations insertions or deletions and can alter protein function.
+Regulation of gene expression controls when and how much protein is produced.
+The lac operon is a classic example of gene regulation in bacteria.
+
+## biotechnology
+Biotechnology uses biological systems and living organisms to develop products and technologies.
+Recombinant DNA technology combines DNA from different sources to create new genetic combinations.
+Restriction enzymes cut DNA at specific recognition sequences and are essential tools in genetic engineering.
+DNA ligase joins fragments of DNA together and is used in recombinant DNA procedures.
+A vector is a DNA molecule used to carry foreign DNA into a host cell.
+Plasmids are small circular DNA molecules in bacteria that serve as common vectors.
+Polymerase chain reaction amplifies specific DNA sequences exponentially in vitro.
+Gel electrophoresis separates DNA fragments by size using an electric field.
+Transgenic organisms have foreign genes inserted into their genome.
+Bt crops contain genes from Bacillus thuringiensis bacteria that produce insect-resistant proteins.
+Gene therapy involves correcting defective genes to treat genetic diseases.
+Stem cells are undifferentiated cells capable of differentiating into various cell types.
+Bioreactors are vessels in which microorganisms or cells are grown to produce biological products.
+Insulin was the first human protein produced commercially through recombinant DNA technology.
+
+## ecology
+Ecology is the study of interactions between organisms and their environment.
+A population is a group of organisms of the same species living in the same area at the same time.
+A community is an assemblage of different species living together in a defined area.
+An ecosystem includes all living organisms in an area and their interactions with the abiotic environment.
+The biosphere is the zone of Earth where life exists including land water and atmosphere.
+A food chain shows the transfer of energy from one organism to another.
+A food web is a network of interconnected food chains in an ecosystem.
+Producers are autotrophs that convert solar energy into chemical energy through photosynthesis.
+Consumers are heterotrophs that obtain energy by eating other organisms.
+Decomposers break down dead organic matter and recycle nutrients back into the ecosystem.
+Energy flow through an ecosystem is unidirectional from sun to producers to consumers.
+The ten percent law states that only about ten percent of energy is transferred from one trophic level to the next.
+Nutrient cycles including carbon nitrogen and water cycles recycle materials through the ecosystem.
+Biodiversity is the variety of life on Earth including genetic species and ecosystem diversity.
+Habitat destruction is the greatest threat to biodiversity.
+Global warming results from increased greenhouse gases trapping heat in the atmosphere.
+Ozone depletion in the stratosphere is caused by chlorofluorocarbons and increases ultraviolet radiation.
+
+## reproduction_organisms
+Asexual reproduction produces offspring genetically identical to the parent without fusion of gametes.
+Binary fission is a form of asexual reproduction in which a cell divides into two equal daughter cells.
+Budding occurs when a new organism develops from a protrusion called a bud on the parent organism.
+Fragmentation occurs when an organism breaks into pieces each capable of growing into a new organism.
+Spore formation is a common method of asexual reproduction in fungi and bacteria.
+Vegetative propagation in plants includes methods like runners bulbs tubers cuttings and grafting.
+Tissue culture is the technique of growing plant cells in nutrient media to produce whole plants.
+Regeneration is the ability of organisms to regrow lost body parts.
+Parthenogenesis is the development of an egg without fertilisation.
+Alternation of generations is the life cycle in plants where haploid gametophyte and diploid sporophyte stages alternate.
+
+## microbes_human_welfare
+Microbes include bacteria fungi viruses protozoa and algae.
+Bacteria like Lactobacillus are used in the production of curd and cheese.
+Saccharomyces cerevisiae or baker's yeast is used in bread making and alcohol fermentation.
+Fermentation is the anaerobic breakdown of sugars by microbes to produce alcohol or lactic acid.
+Antibiotics are compounds produced by microbes that inhibit or kill other microbes.
+Penicillin was the first antibiotic discovered by Alexander Fleming from the fungus Penicillium.
+Biogas is produced by anaerobic decomposition of organic matter by methanogens.
+Biofertilisers include microbes like Rhizobium that fix atmospheric nitrogen into usable forms.
+Biopesticides use microorganisms to control pest populations reducing reliance on chemical pesticides.
+Wastewater treatment uses microbes to decompose organic pollutants in sewage treatment plants.
+Mycorrhizal fungi form mutualistic relationships with plant roots enhancing nutrient absorption.
+Cyanobacteria are photosynthetic prokaryotes that fix nitrogen and are used as biofertilisers in paddy fields.
+
+## organisms_environment
+The abiotic factors of an environment include temperature light water soil and wind.
+Temperature affects metabolic rate enzyme activity and distribution of organisms.
+Photosynthesis and plant growth are strongly influenced by light intensity and quality.
+Water availability is critical for all organisms and determines the distribution of life.
+Adaptations are features of organisms that improve survival and reproduction in their environment.
+Homeostasis is the ability of organisms to maintain a stable internal environment despite external changes.
+Conformers are organisms whose internal conditions change with the external environment.
+Regulators maintain constant internal conditions regardless of external changes.
+Population growth is influenced by birth rate death rate immigration and emigration.
+Logistic growth occurs when population growth slows as it approaches the carrying capacity.
+The carrying capacity is the maximum population size an environment can sustainably support.
+Interspecific interactions include mutualism commensalism parasitism predation and competition.
+Mutualism is an interaction where both species benefit such as mycorrhizae and plants.
+Predation is where one organism hunts and feeds on another driving evolution of prey defences.
+Ecological succession is the gradual process by which ecosystems change and develop over time.

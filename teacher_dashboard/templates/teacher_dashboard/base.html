@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}Teacher Dashboard{% endblock %} — EduTest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/dashboard.css" />
+</head>
+<body>
+
+  {% if user.is_authenticated %}
+  <header class="td-header">
+    <div class="td-header-inner">
+      <span class="td-logo">EduTest <span class="td-logo-accent">Teacher</span></span>
+      <nav class="td-nav">
+        <span class="td-teacher-name">{{ user.teacher_profile.name }}</span>
+        <a href="{% url 'teacher_dashboard:logout' %}" class="td-logout">Logout</a>
+      </nav>
+    </div>
+  </header>
+  {% endif %}
+
+  <main class="td-main">
+    {% if messages %}
+      <div class="td-messages">
+        {% for message in messages %}
+          <div class="td-message td-message--{{ message.tags }}">{{ message }}</div>
+        {% endfor %}
+      </div>
+    {% endif %}
+    {% block content %}{% endblock %}
+  </main>
+
+</body>
+</html>

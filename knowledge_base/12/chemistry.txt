@@ -1,0 +1,86 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 12 | Subject: Chemistry
+
+## electrochemistry
+Electrochemistry is the study of chemical processes that involve the movement of electrons.
+An electrochemical cell converts chemical energy into electrical energy or vice versa.
+A galvanic cell converts chemical energy into electrical energy through spontaneous redox reactions.
+An electrolytic cell uses electrical energy to drive a non-spontaneous chemical reaction.
+The electromotive force of a cell is the potential difference between the two electrodes when no current flows.
+The Nernst equation relates the cell potential to standard potential and ionic concentrations.
+Electrolysis is the process of using electric current to cause chemical change.
+Faraday's first law states that mass deposited during electrolysis is proportional to charge passed.
+Faraday's second law compares the masses deposited by the same charge for different substances.
+The standard hydrogen electrode is the reference electrode with a potential of zero volts.
+Corrosion is an electrochemical process where metals are oxidised in the presence of moisture.
+Galvanisation is the coating of iron with zinc to prevent corrosion.
+Conductivity of electrolytic solutions depends on temperature and concentration.
+Molar conductivity increases with dilution for strong electrolytes.
+Batteries are portable galvanic cells used to power devices.
+
+## chemical_kinetics
+Chemical kinetics is the study of reaction rates and the factors that affect them.
+The rate of reaction is the change in concentration of reactants or products per unit time.
+The rate law expresses the relationship between reaction rate and reactant concentrations.
+The order of reaction is the sum of powers of concentration terms in the rate law.
+The rate constant k is specific to a reaction at a given temperature.
+Activation energy is the minimum energy required for reactants to form products.
+The Arrhenius equation relates the rate constant to temperature and activation energy.
+A catalyst increases the rate of reaction by providing an alternative pathway with lower activation energy.
+Molecularity is the number of molecules participating in the elementary step of a reaction.
+First order reactions have rate proportional to the first power of concentration.
+The half-life of a first order reaction is constant and independent of initial concentration.
+Collision theory states that reactions occur when molecules collide with sufficient energy and correct orientation.
+Temperature increase raises the fraction of molecules with energy greater than activation energy.
+A reaction mechanism is the sequence of elementary steps by which a reaction occurs.
+The rate-determining step is the slowest step in a multi-step reaction mechanism.
+
+## coordination_compounds
+Coordination compounds contain a central metal atom or ion surrounded by ligands.
+A ligand is an atom ion or molecule that donates a pair of electrons to the central metal.
+Monodentate ligands bind to the metal through one donor atom.
+Polydentate ligands bind through more than one donor atom.
+The coordination number is the number of ligand atoms directly bonded to the central metal.
+Werner's theory explains the structure and bonding of coordination compounds.
+Crystal field theory describes bonding in coordination compounds using electrostatic interactions.
+Isomerism in coordination compounds includes structural and stereoisomerism.
+Geometric isomers differ in the spatial arrangement of ligands around the metal.
+Optical isomers are non-superimposable mirror images of each other.
+Chelate complexes are formed when polydentate ligands bind to the metal forming a ring.
+EDTA is an important hexadentate ligand used in analytical chemistry.
+Haemoglobin is a coordination compound of iron that transports oxygen in blood.
+Coordination compounds are used in catalysis medicine and analytical chemistry.
+
+## solid_state
+Solids have definite shape and volume with particles closely packed in ordered arrangements.
+Crystalline solids have a regular repeating arrangement of particles called a crystal lattice.
+Amorphous solids lack long-range order and are sometimes called supercooled liquids.
+The unit cell is the smallest repeating unit of a crystal lattice.
+Ionic solids consist of oppositely charged ions held together by electrostatic forces.
+Covalent network solids have covalent bonds extending throughout the structure.
+Metallic solids consist of metal cations surrounded by a sea of delocalised electrons.
+Molecular solids have discrete molecules held together by intermolecular forces.
+Close packing arrangements include hexagonal close packing and cubic close packing.
+The coordination number in a face-centred cubic structure is 12.
+Point defects in crystals include Frenkel defects and Schottky defects.
+Semiconductors have electrical conductivity between conductors and insulators.
+n-type semiconductors are doped with elements that provide extra electrons.
+p-type semiconductors are doped with elements that create electron holes.
+Magnetic properties of solids include diamagnetism paramagnetism and ferromagnetism.
+
+## solutions
+A solution is a homogeneous mixture of two or more components.
+The solvent is the component present in larger quantity.
+The solute is the component present in smaller quantity.
+Concentration is the amount of solute dissolved in a given amount of solvent or solution.
+Molarity is the number of moles of solute per litre of solution.
+Molality is the number of moles of solute per kilogram of solvent.
+Mole fraction is the ratio of moles of one component to total moles in the mixture.
+Henry's law states that the solubility of a gas is proportional to its partial pressure.
+Raoult's law relates the vapour pressure of a solution to the mole fractions of its components.
+Ideal solutions obey Raoult's law at all concentrations.
+Colligative properties depend only on the number of solute particles not their nature.
+The elevation of boiling point is proportional to the molality of the solution.
+The depression of freezing point is proportional to the molality of the solution.
+Osmotic pressure is the pressure required to prevent osmosis across a semipermeable membrane.
+Van't Hoff factor accounts for the dissociation or association of solutes.

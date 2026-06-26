@@ -1,0 +1,97 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 10 | Subject: English
+
+## prose
+Prose is ordinary written or spoken language that follows natural grammatical structure without metrical patterns.
+A short story is a brief fictional narrative focusing on a single event or character revelation.
+A novel is a long-form fiction that explores complex characters and multiple storylines over many chapters.
+The narrator is the voice telling the story and can be first-person second-person or third-person.
+First-person narration uses the pronoun I and gives a personal intimate perspective.
+Third-person omniscient narration allows the narrator to know the thoughts and feelings of all characters.
+The protagonist is the central character around whom the story revolves.
+The antagonist is the character or force that opposes the protagonist.
+A biography is a non-fiction account of a person's life written by someone else.
+An autobiography is a first-person account of a person's own life.
+The setting refers to the time place and environment in which the story takes place.
+A flashback is a narrative technique that interrupts the present story to depict a past event.
+Foreshadowing hints at future events and creates suspense in a narrative.
+Dialogue is conversation between characters and reveals personality conflict and plot.
+The climax is the turning point or moment of greatest tension in a narrative.
+The resolution or denouement is the part of the story where conflicts are resolved.
+
+## poetry
+Poetry is a form of literary expression that uses rhythm sound imagery and condensed language to convey meaning.
+A stanza is a grouped set of lines in a poem separated from other groups by blank lines.
+Rhyme scheme is the pattern of rhymes at the end of lines in a poem.
+Metre is the rhythmic structure of a poem determined by the pattern of stressed and unstressed syllables.
+A sonnet is a 14-line poem typically with a specific rhyme scheme and written in iambic pentameter.
+An ode is a lyric poem addressed to a person thing or quality expressing admiration or praise.
+A ballad is a narrative poem often set to music telling a story of adventure romance or tragedy.
+Free verse poetry has no regular metre or rhyme scheme allowing greater expressive freedom.
+Symbolism is the use of objects characters or colours to represent abstract ideas or concepts.
+Imagery is descriptive language that appeals to the senses creating vivid mental pictures.
+Personification attributes human qualities or emotions to non-human things or abstract ideas.
+A simile compares two unlike things using the words like or as.
+A metaphor compares two unlike things by stating one thing is another.
+Alliteration is the repetition of the same consonant sound at the beginning of nearby words.
+Assonance is the repetition of similar vowel sounds in nearby words.
+Onomatopoeia is the use of words that imitate the sounds they describe such as buzz or crash.
+Hyperbole is deliberate exaggeration used for emphasis or comic effect.
+Irony is the expression of meaning through language that normally signifies the opposite.
+A refrain is a phrase or line repeated at intervals throughout a poem.
+The tone of a poem is the poet's attitude toward the subject conveyed through word choice and style.
+
+## grammar
+Grammar is the set of structural rules governing the composition of words phrases clauses and sentences.
+A noun is a word that names a person place thing or idea.
+A pronoun replaces a noun to avoid repetition such as he she it they.
+A verb expresses action state or occurrence in a sentence.
+An adjective modifies a noun or pronoun by describing its qualities.
+An adverb modifies a verb adjective or another adverb indicating manner degree time or place.
+A preposition links a noun or pronoun to other words expressing spatial or temporal relationships.
+A conjunction connects words phrases clauses or sentences.
+An interjection is a word or phrase that expresses a sudden emotion or exclamation.
+A subject is the noun or pronoun that performs the action of the verb.
+A predicate contains the verb and states something about the subject.
+A phrase is a group of words without a subject and verb pair that functions as a single part of speech.
+A clause is a group of words with a subject and a predicate.
+An independent clause expresses a complete thought and can stand alone as a sentence.
+A dependent clause cannot stand alone and depends on a main clause for meaning.
+Active voice sentences have the subject performing the action expressed by the verb.
+Passive voice sentences have the subject receiving the action expressed by the verb.
+Direct speech quotes the exact words spoken by a person within quotation marks.
+Indirect speech reports what was said without quoting exact words and requires changes in tense pronoun and time references.
+
+## writing_skills
+Writing skills encompass the ability to communicate ideas clearly effectively and appropriately in written form.
+Formal letters follow a structured format including sender's address date recipient's address subject salutation body and closing.
+Informal letters are written to friends or family in a conversational tone without strict formatting rules.
+An application letter requests something such as leave employment or admission using formal language.
+A notice is a short formal announcement informing a specific group about an event meeting or instruction.
+A report is an objective account of an event or situation based on observation investigation or research.
+A debate speech presents a well-structured argument for or against a given motion.
+A speech requires an introduction main points supported by evidence and a conclusion.
+Paragraph writing involves a clear topic sentence supporting sentences and a concluding sentence.
+A story must have a well-developed plot interesting characters a clear setting and a satisfying conclusion.
+Précis writing condenses a passage to approximately one-third its original length retaining all key ideas.
+A diary entry is a personal account of events and feelings written in first person with date and time.
+An essay has an introduction that presents the thesis body paragraphs that develop arguments and a conclusion.
+Cohesion in writing is achieved through linking words such as however therefore moreover and in contrast.
+Editing involves checking writing for grammatical errors spelling mistakes and clarity of expression.
+
+## literature
+Literature is the body of written works including fiction non-fiction poetry and drama produced by a culture or language.
+Theme is the central idea or underlying message of a literary work.
+Character development shows how a character changes or grows throughout the course of a story.
+A static character remains essentially the same throughout the narrative.
+A dynamic character undergoes significant internal change over the course of the story.
+Conflict is the struggle between opposing forces and drives the plot of a narrative.
+Internal conflict occurs within a character's mind involving a moral dilemma or emotional struggle.
+External conflict occurs between a character and an outside force such as nature society or another character.
+Satire uses irony humour and exaggeration to criticise human vices and social issues.
+Allegory is a narrative in which characters and events symbolise deeper moral or political meanings.
+A motif is a recurring element image or idea in a literary work that contributes to the theme.
+Literary devices are techniques writers use to convey meaning and create effects on the reader.
+Point of view is the perspective from which the story is told influencing what readers know and feel.
+Dramatic irony occurs when the audience knows something that the characters do not.
+The denouement is the final resolution of a story's plot after the climax.

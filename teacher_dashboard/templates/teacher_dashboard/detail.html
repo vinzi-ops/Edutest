@@ -1,0 +1,113 @@
+{% extends 'teacher_dashboard/base.html' %}
+{% block title %}Review Submission{% endblock %}
+{% block content %}
+<div class="td-container">
+  <a href="{% url 'teacher_dashboard:queue' %}" class="td-back">← Back to Queue</a>
+
+  <div class="td-detail-header">
+    <h1 class="td-page-title">{{ session.student_name|default:"Unknown Student" }}</h1>
+    <span class="td-badge td-badge--{{ submission.status }}">{{ submission.get_status_display }}</span>
+  </div>
+  <p class="td-page-sub">
+    {{ session.subject|title }} · Class {{ session.standard }}
+    {% if session.student_email %} · {{ session.student_email }}{% endif %}
+  </p>
+
+  <div class="td-detail-grid">
+
+    <!-- PDF + flag reason -->
+    <div class="td-panel">
+      <h2 class="td-panel-title">📄 Submitted PDF</h2>
+
+      {% if submission.pdf_file %}
+        <a href="{{ submission.pdf_file.url }}" target="_blank" class="td-pdf-link">
+          Open PDF in new tab →
+        </a>
+      {% else %}
+        <p class="td-muted">No PDF file available (may have been auto-cleaned up).</p>
+      {% endif %}
+
+      {% if evaluation.review_reason %}
+      <div class="td-flag-reason">
+        ⚠ {{ evaluation.review_reason }}
+      </div>
+      {% endif %}
+
+      {% if evaluation.ocr_used %}
+      <div class="td-ocr-note">
+        OCR was used to read this PDF — confidence: {{ evaluation.ocr_confidence }}%
+      </div>
+      {% endif %}
+
+      {% if not evaluation.used_labelled_mode %}
+      <div class="td-ocr-note">
+        Answers weren't clearly labelled with question numbers —
+        scoring is based on the whole document, not per-question precision.
+      </div>
+      {% endif %}
+
+      {% if submission.text_notes %}
+      <div class="td-notes-block">
+        <h3 class="td-notes-title">Student's Quick Notes</h3>
+        <p class="td-notes-text">{{ submission.text_notes }}</p>
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- Engine's evaluation breakdown -->
+    <div class="td-panel">
+      <h2 class="td-panel-title">🤖 Engine's Evaluation</h2>
+
+      {% if evaluation.total_score is not None %}
+      <div class="td-score-row">
+        <span class="td-score-num">{{ evaluation.total_score }}</span>
+        <span class="td-score-sep">/</span>
+        <span class="td-score-total">{{ evaluation.total_marks }}</span>
+        <span class="td-score-pct">({{ evaluation.percentage }}%)</span>
+      </div>
+      {% else %}
+        <p class="td-muted">No automated score available for this submission.</p>
+      {% endif %}
+
+      {% for q in evaluation.question_results %}
+      <div class="td-question-block">
+        <div class="td-q-header">
+          <span class="td-q-num">Q{{ q.question_id }}</span>
+          <span class="td-q-score">{{ q.score }} / {{ q.max_marks }}</span>
+        </div>
+        <p class="td-q-text">{{ q.question_text }}</p>
+        <div class="td-keywords">
+          <div class="td-found">✓ Found: {{ q.found_keywords|join:", "|default:"none" }}</div>
+          <div class="td-missing">✗ Missing: {{ q.missing_keywords|join:", "|default:"none" }}</div>
+        </div>
+        <p class="td-q-feedback">{{ q.feedback }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <!-- Override / verify form -->
+  <div class="td-panel td-override-panel">
+    <h2 class="td-panel-title">✅ Confirm or Override</h2>
+    <form method="post" class="td-override-form">
+      {% csrf_token %}
+
+      <label class="td-label" for="{{ form.final_score.id_for_label }}">
+        {{ form.final_score.label }}
+      </label>
+      {{ form.final_score }}
+      {% if form.final_score.errors %}
+        <div class="td-field-error">{{ form.final_score.errors|striptags }}</div>
+      {% endif %}
+
+      <label class="td-label" for="{{ form.comment.id_for_label }}">
+        {{ form.comment.label }}
+      </label>
+      {{ form.comment }}
+
+      <button type="submit" class="td-btn-primary">Verify &amp; Send Result</button>
+    </form>
+  </div>
+
+</div>
+{% endblock %}

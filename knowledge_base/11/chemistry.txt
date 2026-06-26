@@ -1,0 +1,139 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 11 | Subject: Chemistry
+
+## basic_chemistry
+Chemistry is the branch of science that studies the composition structure properties and changes of matter.
+Matter is anything that has mass and occupies space.
+Atoms are the smallest particles of an element that retain its chemical properties.
+A molecule is a group of atoms bonded together representing the smallest unit of a compound or element.
+The mole is the SI unit of amount of substance equal to 6.022 times 10 to the power 23 particles.
+Avogadro's number is 6.022 times 10 to the power 23 and represents the number of particles in one mole.
+Molar mass is the mass of one mole of a substance expressed in grams per mole.
+The empirical formula shows the simplest whole-number ratio of atoms in a compound.
+The molecular formula shows the actual number of atoms of each element in a molecule.
+Stoichiometry is the study of quantitative relationships between reactants and products in a chemical reaction.
+The law of conservation of mass states that mass is neither created nor destroyed in a chemical reaction.
+The law of definite proportions states that a compound always contains elements in a fixed mass ratio.
+
+## atomic_structure
+The atom consists of a central nucleus containing protons and neutrons surrounded by electrons.
+Protons carry a positive charge neutrons are electrically neutral and electrons carry a negative charge.
+The atomic number is the number of protons in the nucleus of an atom.
+The mass number is the total number of protons and neutrons in the nucleus.
+Isotopes are atoms of the same element with the same atomic number but different mass numbers.
+The Bohr model describes electrons moving in fixed circular orbits called shells around the nucleus.
+Quantum numbers describe the state of an electron in an atom.
+The principal quantum number n indicates the energy level or shell of an electron.
+The azimuthal quantum number l indicates the shape of the orbital.
+The magnetic quantum number ml indicates the orientation of the orbital.
+The spin quantum number ms indicates the spin of the electron as plus or minus one half.
+The Pauli exclusion principle states that no two electrons in an atom can have the same set of four quantum numbers.
+Hund's rule states that electrons occupy orbitals singly first before pairing up.
+The Aufbau principle states that electrons fill orbitals in order of increasing energy.
+
+## periodic_table
+The modern periodic table arranges elements by increasing atomic number.
+Periods are horizontal rows in the periodic table and there are seven periods.
+Groups or families are vertical columns in the periodic table and there are 18 groups.
+Elements in the same group have the same number of valence electrons and similar chemical properties.
+Atomic radius generally decreases across a period and increases down a group.
+Ionisation energy is the energy required to remove an electron from a gaseous atom.
+Ionisation energy generally increases across a period and decreases down a group.
+Electronegativity is the ability of an atom to attract shared electrons in a covalent bond.
+Electronegativity generally increases across a period and decreases down a group.
+Metals are found on the left side of the periodic table and non-metals on the right.
+Metalloids have properties intermediate between metals and non-metals.
+The noble gases in Group 18 are chemically inert due to their complete valence shells.
+Transition metals are found in Groups 3 to 12 and have variable oxidation states.
+
+## chemical_bonding
+Chemical bonding is the force of attraction that holds atoms together in compounds.
+An ionic bond forms by the transfer of electrons from a metal to a non-metal.
+A covalent bond forms by the sharing of electron pairs between non-metal atoms.
+A coordinate bond or dative bond forms when one atom donates both electrons for the shared pair.
+Electronegativity difference determines bond type with large differences producing ionic bonds.
+Lewis structures show the arrangement of valence electrons in molecules.
+VSEPR theory predicts molecular shapes based on the repulsion between electron pairs.
+A linear molecule like carbon dioxide has a bond angle of 180 degrees.
+A bent molecule like water has a bond angle of approximately 104.5 degrees.
+Hybridisation is the mixing of atomic orbitals to form new hybrid orbitals for bonding.
+sp hybridisation produces two hybrid orbitals and a linear geometry.
+sp2 hybridisation produces three hybrid orbitals and a trigonal planar geometry.
+sp3 hybridisation produces four hybrid orbitals and a tetrahedral geometry.
+Sigma bonds are formed by end-to-end overlap of orbitals.
+Pi bonds are formed by side-to-side overlap of orbitals.
+Intermolecular forces include Van der Waals forces dipole-dipole interactions and hydrogen bonding.
+
+## states_of_matter
+Matter exists in three main states solid liquid and gas.
+A gas has no definite shape or volume and its molecules move freely.
+Boyle's law states that pressure and volume of a gas are inversely proportional at constant temperature.
+Charles's law states that volume and temperature of a gas are directly proportional at constant pressure.
+The ideal gas law combines Boyle's and Charles's laws as PV equals nRT.
+Dalton's law of partial pressures states that total pressure of a gas mixture equals the sum of partial pressures.
+The kinetic molecular theory describes gas behaviour in terms of moving particles.
+Real gases deviate from ideal behaviour at high pressure and low temperature.
+The Van der Waals equation accounts for intermolecular forces and molecular volume in real gases.
+Surface tension is the energy required to increase the surface area of a liquid.
+Viscosity is the resistance of a liquid to flow.
+Crystalline solids have ordered repeating arrangements of atoms ions or molecules.
+Amorphous solids lack long-range order and are sometimes called supercooled liquids.
+
+## thermodynamics
+Thermodynamics studies energy changes during physical and chemical processes.
+A system is the part of the universe under study and the surroundings are everything else.
+An open system can exchange both matter and energy with the surroundings.
+A closed system can exchange energy but not matter with the surroundings.
+An isolated system cannot exchange either matter or energy with the surroundings.
+Internal energy U is the total energy of a system including kinetic and potential energy.
+Enthalpy H is defined as internal energy plus the product of pressure and volume.
+Enthalpy change delta H equals the heat absorbed or released at constant pressure.
+Exothermic reactions release heat to the surroundings and have negative delta H.
+Endothermic reactions absorb heat from the surroundings and have positive delta H.
+Hess's law states that the enthalpy change for a reaction is the same regardless of the pathway taken.
+Entropy S is a measure of the disorder or randomness of a system.
+The Gibbs free energy change delta G determines the spontaneity of a reaction.
+A reaction is spontaneous when delta G is negative.
+
+## equilibrium
+Chemical equilibrium is the state in which the rates of forward and reverse reactions are equal.
+At equilibrium the concentrations of reactants and products remain constant.
+The equilibrium constant K is the ratio of product concentrations to reactant concentrations each raised to their stoichiometric coefficients.
+A large equilibrium constant indicates the reaction favours product formation.
+A small equilibrium constant indicates the reaction favours the reactants.
+Le Chatelier's principle states that if a system in equilibrium is disturbed it will shift to counteract the disturbance.
+Increasing concentration of a reactant shifts equilibrium toward products.
+Increasing temperature shifts equilibrium in the endothermic direction.
+Increasing pressure shifts equilibrium toward the side with fewer moles of gas.
+A catalyst increases the rate of both forward and reverse reactions equally and does not affect equilibrium position.
+The degree of dissociation is the fraction of the total moles that dissociate in a reversible reaction.
+Buffer solutions resist changes in pH when small amounts of acid or base are added.
+
+## hydrocarbons
+Hydrocarbons are organic compounds containing only carbon and hydrogen.
+Alkanes are saturated hydrocarbons with only single bonds and follow the general formula CnH2n plus 2.
+Alkenes are unsaturated hydrocarbons with one or more double bonds and follow the general formula CnH2n.
+Alkynes are unsaturated hydrocarbons with one or more triple bonds and follow the general formula CnH2n minus 2.
+Aromatic hydrocarbons contain a benzene ring with alternating single and double bonds.
+IUPAC nomenclature provides a systematic method for naming organic compounds.
+The longest carbon chain containing the functional group is selected as the parent chain.
+Isomers are compounds with the same molecular formula but different structural arrangements.
+Structural isomers differ in the connectivity of atoms.
+Stereoisomers have the same connectivity but different spatial arrangements of atoms.
+Geometric or cis-trans isomers arise due to restricted rotation around a double bond.
+Free radical substitution is the mechanism for reactions of alkanes with halogens.
+Electrophilic addition is the mechanism for reactions of alkenes with halogens and hydrogen halides.
+
+## organic_chemistry
+Organic chemistry is the study of compounds containing carbon.
+The carbon atom forms four covalent bonds and can form chains rings and branched structures.
+Functional groups are specific groups of atoms that determine the chemical properties of organic molecules.
+Alcohols contain the hydroxyl group OH and have the general formula CnH2n plus 1 OH.
+Aldehydes contain the CHO group and are formed by oxidation of primary alcohols.
+Ketones contain the carbonyl group CO flanked by carbon atoms and are formed by oxidation of secondary alcohols.
+Carboxylic acids contain the COOH group and are weak organic acids.
+Esters are formed by the reaction of carboxylic acids with alcohols in a process called esterification.
+Amines contain the nitrogen atom bonded to one or more carbon atoms.
+Addition polymerisation forms polymers from alkene monomers by addition reactions.
+Condensation polymerisation forms polymers with loss of small molecules like water.
+Inductive effect is the transmission of electron density through a chain of atoms.

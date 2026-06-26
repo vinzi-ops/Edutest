@@ -1,0 +1,130 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 10 | Subject: Social Science
+
+## nationalism_india
+Nationalism is a sense of shared identity and loyalty to a nation characterised by common history culture and aspirations.
+The Indian National Congress was founded in 1885 and became the principal organisation for the independence movement.
+Mahatma Gandhi transformed the national movement into a mass movement with non-violent civil disobedience.
+The Non-Cooperation Movement of 1920 called on Indians to boycott British goods institutions and services.
+The Civil Disobedience Movement began in 1930 with Gandhi's Dandi March to protest the salt tax.
+The Quit India Movement of 1942 demanded immediate independence and was accompanied by the slogan Do or Die.
+Bal Gangadhar Tilak popularised the slogan Swaraj is my birthright and I shall have it.
+Rabindranath Tagore composed Jana Gana Mana which became India's national anthem.
+Bankim Chandra Chattopadhyay wrote Vande Mataram which became the inspirational song of the movement.
+The partition of Bengal in 1905 by Lord Curzon sparked widespread protests and the Swadeshi movement.
+The Rowlatt Act of 1919 gave the British government power to detain people without trial.
+The Jallianwala Bagh massacre of 1919 turned many Indians decisively against British rule.
+Subhas Chandra Bose formed the Indian National Army to fight for independence from Japanese-controlled Southeast Asia.
+
+## federalism
+Federalism is a system of government in which power is divided between a central authority and constituent units.
+India is a federal country with a strong central government and states sharing powers.
+The Constitution of India divides legislative powers into the Union List State List and Concurrent List.
+The Union List contains subjects on which only the Parliament can make laws.
+The State List contains subjects on which only state legislatures can make laws.
+The Concurrent List contains subjects on which both Parliament and state legislatures can legislate.
+Residual powers are those not mentioned in any list and they vest with the central government in India.
+Federalism involves two or more tiers of government each with its own jurisdiction.
+The 73rd and 74th Constitutional Amendments strengthened local self-government in India.
+Panchayati Raj institutions form the third tier of government at the grassroots level.
+Gram Panchayat Panchayat Samiti and Zila Parishad are the three levels of rural local government.
+Municipal corporations councils and nagar panchayats govern urban areas.
+Coalition governments are common in India requiring parties to share power and accommodate diverse interests.
+
+## democracy
+Democracy is a form of government in which the supreme power is vested in the people and exercised by them directly or through elected representatives.
+The key features of democracy include free and fair elections rule of law protection of rights and separation of powers.
+Representative democracy involves citizens electing representatives to make decisions on their behalf.
+Universal adult franchise gives every citizen above 18 the right to vote regardless of caste religion or gender.
+The Election Commission of India is an independent body responsible for conducting free and fair elections.
+The Constitution of India guarantees Fundamental Rights to all citizens including right to equality liberty and education.
+The Right to Information Act empowers citizens to access information from government offices.
+Separation of powers divides government authority among the legislature executive and judiciary.
+Checks and balances prevent any one branch of government from becoming too powerful.
+Political parties play a crucial role in democracies by contesting elections and forming governments.
+A multi-party system like India's offers voters a choice between several parties with different ideologies.
+Democratic movements across the world have fought for equal voting rights women's rights and civil liberties.
+
+## resources_development
+Resources are anything that can be used to satisfy human needs.
+Resources can be classified as natural human-made and human resources.
+Natural resources include land water forests minerals and solar energy.
+Resource planning is essential to ensure equitable distribution and conservation for future generations.
+Land is an important natural resource used for agriculture settlements industry and transport.
+Land degradation occurs due to deforestation soil erosion waterlogging and chemical pollution.
+Land use pattern refers to the proportion of land used for different purposes like forests agriculture and wasteland.
+Soil is the most important natural resource for agriculture and supports the biodiversity of ecosystems.
+Alluvial soil is the most fertile soil in India found mainly in the Indo-Gangetic plains.
+Black soil or regur is ideal for growing cotton and is found in the Deccan Plateau.
+Red and yellow soil is found in low-rainfall areas of peninsular India.
+Laterite soil is found in high-rainfall hilly areas and is poor in nutrients.
+Soil conservation measures include contour ploughing terrace farming and afforestation.
+
+## water_resources
+Water is an essential natural resource required for drinking agriculture industry and ecosystems.
+Fresh water accounts for a very small percentage of total water on Earth.
+The uneven distribution of rainfall in India creates regional water scarcity.
+Dams are multipurpose river valley projects used for irrigation electricity and flood control.
+The Bhakra Nangal dam on the Sutlej river is one of India's largest multipurpose dams.
+Rainwater harvesting collects and stores rainwater for later use reducing dependence on groundwater.
+Rooftop rainwater harvesting is widely practiced in Tamil Nadu and Rajasthan.
+Traditional water harvesting structures include stepwells tanks johads and kunds.
+Overextraction of groundwater leads to falling water tables and land subsidence.
+Water scarcity can be due to variation in seasonal or annual precipitation or wasteful use of water.
+Watershed management protects and rehabilitates the soil and water resources of an area.
+Water pollution from industrial effluents agricultural runoff and sewage threatens water bodies.
+
+## agriculture
+Agriculture is the primary occupation of a large portion of India's population and contributes significantly to GDP.
+Kharif crops are sown in the rainy season and harvested in autumn including rice cotton and maize.
+Rabi crops are sown in winter and harvested in spring including wheat barley and mustard.
+Zaid crops are grown in the short summer season between rabi and kharif including watermelon and cucumber.
+The Green Revolution in the 1960s introduced high-yielding varieties of wheat and rice significantly increasing production.
+Irrigation is essential in areas of insufficient or irregular rainfall.
+Canal irrigation is important in Punjab Haryana and Uttar Pradesh.
+Well and tube well irrigation is widely used in alluvial plains.
+India is the largest producer of milk pulses and tea in the world.
+Land reforms including abolition of zamindari system and redistribution of land improved agricultural equity.
+Drip irrigation and sprinkler systems help conserve water while improving crop yields.
+Organic farming avoids chemical fertilisers and pesticides preferring natural methods.
+
+## consumer_rights
+Consumer rights protect buyers from unfair trade practices exploitation and unsafe products.
+The Consumer Protection Act of 2019 provides for consumer rights and mechanisms for addressing grievances.
+The right to safety protects consumers from products that are dangerous to health or life.
+The right to information ensures consumers receive accurate details about price quality and quantity.
+The right to choose allows consumers access to a variety of goods at competitive prices.
+The right to redressal allows consumers to seek fair compensation for grievances.
+The right to consumer education enables consumers to make informed choices.
+Consumer courts at district state and national levels handle consumer disputes.
+The Bureau of Indian Standards certifies products meeting quality and safety standards using the ISI mark.
+Hallmark certification ensures the purity of gold jewellery.
+Misleading advertisements false labelling and adulteration are violations of consumer rights.
+Consumers can file complaints online through the National Consumer Helpline.
+
+## globalisation
+Globalisation is the process of integration and interaction among people companies and governments worldwide.
+Liberalisation refers to the removal of trade barriers and relaxing government regulations to promote free market activity.
+Privatisation involves transferring ownership of businesses from government to private individuals.
+The World Trade Organisation promotes free trade and settles trade disputes between member nations.
+Multinational corporations operate in multiple countries and invest where production costs are lowest.
+Foreign Direct Investment involves investment by foreign entities in Indian businesses and industries.
+Special Economic Zones are designated areas with special economic regulations to attract foreign investment.
+Globalisation has led to increased exports job creation and access to foreign goods in India.
+The negative impacts of globalisation include loss of local industries environmental damage and cultural homogenisation.
+Outsourcing involves contracting work to companies or individuals outside the main organisation often abroad.
+Information technology has greatly accelerated globalisation by enabling instant communication and data exchange.
+
+## money_credit
+Money is anything generally accepted as a medium of exchange store of value and unit of account.
+Barter system was the earliest form of exchange involving direct trade of goods and services.
+Currency notes and coins are forms of money issued by the Reserve Bank of India.
+Demand deposits are money in bank accounts that can be withdrawn on demand.
+The Reserve Bank of India regulates the money supply and credit in the Indian economy.
+Banks accept deposits from the public and lend money to borrowers charging interest.
+Credit refers to the borrowing and lending of money with a promise to repay in the future.
+Collateral is an asset pledged by the borrower as security against a loan.
+Formal sources of credit include banks cooperatives and microfinance institutions.
+Informal sources of credit include moneylenders traders and relatives.
+Self-Help Groups provide microcredit to rural women enabling them to start small enterprises.
+Interest rate is the cost of borrowing money expressed as a percentage of the principal.

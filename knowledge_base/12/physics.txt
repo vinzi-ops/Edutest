@@ -1,0 +1,142 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 12 | Subject: Physics
+
+## electrostatics
+Electrostatics is the study of electric charges at rest.
+Electric charge is a fundamental property of matter and comes in two types positive and negative.
+Like charges repel each other while unlike charges attract each other.
+Coulomb's law states that the force between two point charges is proportional to the product of charges and inversely proportional to the square of the distance between them.
+The principle of superposition states that the net force on a charge due to multiple charges is the vector sum of individual forces.
+Electric field is the region around a charge where another charge experiences a force.
+Electric field intensity is the force per unit positive charge at a point.
+Electric field lines originate from positive charges and terminate at negative charges.
+Electric potential is the work done per unit charge in bringing a positive test charge from infinity to a point.
+Equipotential surfaces are surfaces on which every point is at the same potential.
+A capacitor stores electric charge and energy in an electric field.
+The capacitance of a capacitor is the ratio of charge stored to potential difference applied.
+Dielectrics are insulating materials that increase capacitance when placed between capacitor plates.
+Gauss's law states that the total electric flux through any closed surface equals the enclosed charge divided by permittivity.
+
+## current_electricity
+Electric current is the rate of flow of charge through a conductor.
+Ohm's law states that the current through a conductor is directly proportional to the voltage across it at constant temperature.
+Resistance is the opposition offered by a conductor to the flow of electric current.
+Resistivity is an intrinsic property of a material independent of its dimensions.
+Conductivity is the reciprocal of resistivity.
+Drift velocity is the average velocity of electrons in a conductor under an electric field.
+Kirchhoff's voltage law states that the sum of all potential differences around any closed loop is zero.
+Kirchhoff's current law states that the total current entering a junction equals the total current leaving it.
+The Wheatstone bridge is a circuit used to measure unknown resistance with high precision.
+A potentiometer is used to measure potential difference and can compare EMFs of cells.
+The internal resistance of a cell is the resistance offered by the cell itself to current flow.
+The terminal voltage of a cell is less than its EMF when current is drawn due to internal resistance.
+Electric power is the rate of energy dissipation in a circuit and equals current squared times resistance.
+
+## magnetic_effects
+Magnetic field is a region in which a moving charge or magnetic material experiences a force.
+The Biot-Savart law gives the magnetic field produced by a small current-carrying element.
+Ampere's circuital law relates the magnetic field around a closed loop to the current passing through it.
+A long straight current-carrying conductor produces circular magnetic field lines around it.
+The magnetic force on a moving charge is given by the Lorentz force law.
+A current-carrying conductor in a magnetic field experiences a force called the Ampere force.
+The magnetic moment of a current loop is the product of current and area of the loop.
+A solenoid is a coil of wire that produces a uniform magnetic field inside when current flows through it.
+A toroid is a solenoid bent into a closed loop and has a magnetic field only within its core.
+Magnetism and electricity are aspects of a unified electromagnetic force.
+Magnetic permeability measures how easily a material can be magnetised.
+Diamagnetic materials are weakly repelled by magnetic fields.
+Paramagnetic materials are weakly attracted to magnetic fields.
+Ferromagnetic materials like iron are strongly attracted to magnetic fields and can be permanently magnetised.
+
+## electromagnetic_induction
+Electromagnetic induction is the production of an EMF in a conductor due to a changing magnetic flux.
+Faraday's first law states that whenever the magnetic flux through a circuit changes an EMF is induced.
+Faraday's second law states that the magnitude of induced EMF equals the rate of change of magnetic flux.
+Lenz's law states that the direction of induced current is such that it opposes the change that causes it.
+Magnetic flux is the product of magnetic field strength and the area perpendicular to the field.
+Self-inductance is the property of a coil by which it opposes changes in current through itself.
+Mutual inductance is the property of two coils by which a change in current in one induces an EMF in the other.
+A transformer uses mutual induction to change alternating voltage levels.
+A step-up transformer increases voltage and decreases current while a step-down transformer does the reverse.
+Eddy currents are induced currents in a conductor that oppose the motion causing them.
+Alternating current changes direction periodically and is described by frequency amplitude and phase.
+The RMS value of AC is equivalent to the DC value that produces the same power dissipation.
+
+## optics
+Optics is the branch of physics dealing with the behaviour and properties of light.
+Reflection is the bouncing back of light from a surface.
+The law of reflection states the angle of incidence equals the angle of reflection.
+Refraction is the bending of light as it passes from one medium to another due to change in speed.
+Snell's law relates the angles of incidence and refraction to the refractive indices of the two media.
+Total internal reflection occurs when light travels from a denser to a rarer medium at an angle exceeding the critical angle.
+Optical fibres use total internal reflection to transmit light signals over long distances.
+A convex lens converges parallel rays and is called a converging lens.
+A concave lens diverges parallel rays and is called a diverging lens.
+The lens maker's equation relates focal length to the radii of curvature and refractive index.
+The power of a lens is the reciprocal of focal length measured in dioptres.
+Interference is the superposition of two or more waves producing regions of reinforcement and cancellation.
+Diffraction is the bending of waves around obstacles or through openings.
+Polarisation is the restriction of vibrations of light to a single plane.
+The human eye is a natural optical instrument that forms real inverted images on the retina.
+
+## semiconductor_devices
+A semiconductor is a material with electrical conductivity between that of a conductor and an insulator.
+Silicon and germanium are the most commonly used semiconductor materials.
+In an intrinsic semiconductor conduction is due to thermally generated electron-hole pairs.
+Doping introduces impurity atoms into a semiconductor to increase its conductivity.
+n-type semiconductors are created by doping with pentavalent impurities providing extra electrons.
+p-type semiconductors are created by doping with trivalent impurities creating holes.
+A p-n junction is formed when p-type and n-type semiconductors are joined together.
+The depletion region at a p-n junction is depleted of free charge carriers.
+Forward bias reduces the depletion region and allows current to flow.
+Reverse bias increases the depletion region and allows only a small leakage current.
+A diode allows current to flow in only one direction and is used for rectification.
+A transistor is a semiconductor device used for amplification and switching.
+A common emitter amplifier uses a transistor in common emitter configuration to amplify signals.
+Logic gates are basic building blocks of digital circuits implementing Boolean operations.
+Integrated circuits pack millions of transistors onto a single silicon chip.
+
+## dual_nature
+Wave-particle duality is the concept that light and matter exhibit properties of both waves and particles.
+The photoelectric effect demonstrates the particle nature of light.
+Einstein's explanation of the photoelectric effect proposes that light consists of photons.
+A photon is a quantum of electromagnetic radiation with energy equal to h times frequency.
+Planck's constant h is approximately 6.626 times 10 to the power negative 34 joule seconds.
+The work function is the minimum energy required to remove an electron from a metal surface.
+Threshold frequency is the minimum frequency of light needed to cause the photoelectric effect.
+The stopping potential is the potential needed to stop the most energetic emitted electrons.
+De Broglie proposed that particles of matter have an associated wavelength.
+The de Broglie wavelength of a particle is Planck's constant divided by its momentum.
+Electron diffraction experiments confirmed the wave nature of electrons.
+Heisenberg's uncertainty principle states that position and momentum of a particle cannot both be precisely known simultaneously.
+
+## atoms_nuclei
+The Bohr model of the hydrogen atom describes electrons in discrete circular orbits.
+Electrons can only occupy orbits with specific quantised energy levels.
+When an electron transitions from a higher to a lower energy level it emits a photon.
+The energy of an emitted photon equals the energy difference between the two levels.
+The atomic nucleus contains protons and neutrons collectively called nucleons.
+Nuclear forces are short-range forces that hold nucleons together and are much stronger than electromagnetic forces.
+Radioactivity is the spontaneous emission of particles or radiation from an unstable nucleus.
+Alpha decay emits an alpha particle consisting of two protons and two neutrons.
+Beta decay involves the emission of an electron or positron from the nucleus.
+Gamma decay involves emission of high-energy electromagnetic radiation from an excited nucleus.
+The half-life of a radioactive substance is the time required for half the nuclei to decay.
+Nuclear fission is the splitting of a heavy nucleus into lighter nuclei releasing enormous energy.
+Nuclear fusion is the combining of light nuclei to form a heavier nucleus releasing energy.
+
+## communication_systems
+Communication is the process of transferring information from one point to another.
+The basic elements of a communication system are a transmitter channel and receiver.
+Modulation is the process of superimposing information signals onto a carrier wave.
+Amplitude modulation varies the amplitude of the carrier wave according to the signal.
+Frequency modulation varies the frequency of the carrier wave according to the signal.
+Bandwidth is the range of frequencies within a signal and determines the information capacity.
+Electromagnetic waves of different frequencies are used for different communication applications.
+Radio waves are used for AM and FM radio broadcasting.
+Microwaves are used for satellite communication and mobile phone networks.
+Infrared waves are used in remote controls and short-distance communication.
+Sky wave propagation uses the ionosphere to reflect radio waves over long distances.
+Space wave propagation is used for line-of-sight communication for frequencies above 40 MHz.
+Satellite communication uses geostationary satellites to relay signals around the globe.
+The internet is a global network that uses optical fibre cables and wireless links for data transmission.

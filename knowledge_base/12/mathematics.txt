@@ -1,0 +1,117 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 12 | Subject: Mathematics
+
+## matrices_determinants
+A matrix is a rectangular array of numbers arranged in rows and columns.
+The order of a matrix is defined by the number of rows and columns written as m by n.
+A square matrix has equal number of rows and columns.
+The identity matrix has ones on the main diagonal and zeros elsewhere.
+A diagonal matrix has non-zero elements only on the main diagonal.
+Matrix addition is defined only for matrices of the same order.
+Matrix multiplication requires the number of columns in the first matrix to equal the number of rows in the second.
+The transpose of a matrix is obtained by interchanging its rows and columns.
+A symmetric matrix equals its own transpose.
+A skew-symmetric matrix equals the negative of its transpose.
+The determinant is a scalar value computed from the elements of a square matrix.
+Cramer's rule uses determinants to solve a system of linear equations.
+The inverse of a matrix A exists if and only if the determinant of A is non-zero.
+The inverse is computed as the adjoint of A divided by the determinant of A.
+Elementary row operations are used to reduce a matrix to row echelon form.
+
+## continuity_differentiability
+A function is continuous at a point if the limit equals the function value at that point.
+Continuity requires the function to be defined at the point and the limit to exist.
+A function continuous on a closed interval satisfies the Intermediate Value Theorem.
+Differentiability at a point requires the existence of the derivative which is the limit of the difference quotient.
+Every differentiable function is continuous but a continuous function may not be differentiable.
+The derivative of a composite function is found using the chain rule.
+Implicit differentiation is used when the function is defined implicitly by an equation.
+Logarithmic differentiation simplifies derivatives of products quotients and powers.
+Higher-order derivatives are obtained by differentiating the derivative repeatedly.
+Rolle's theorem states that if a function is continuous on a closed interval differentiable on the open interval and equal at the endpoints then there exists a point where the derivative is zero.
+Lagrange's Mean Value Theorem states that the derivative at some interior point equals the average rate of change over the interval.
+
+## applications_derivatives
+The derivative represents the instantaneous rate of change of a function.
+Velocity is the derivative of displacement with respect to time.
+Acceleration is the derivative of velocity with respect to time.
+A function is increasing on an interval if its derivative is positive throughout that interval.
+A function is decreasing on an interval if its derivative is negative throughout that interval.
+A critical point is where the derivative is zero or undefined.
+A local maximum occurs where the derivative changes from positive to negative.
+A local minimum occurs where the derivative changes from negative to positive.
+The second derivative test determines the nature of critical points.
+If the second derivative is negative at a critical point it is a local maximum.
+If the second derivative is positive at a critical point it is a local minimum.
+Linear approximation uses the tangent line to estimate function values near a point.
+Maxima and minima problems solve optimisation in geometry physics and economics.
+The tangent to a curve at a point has slope equal to the derivative at that point.
+
+## integrals
+Integration is the reverse process of differentiation.
+The indefinite integral of a function f of x is a function whose derivative is f of x.
+The constant of integration C is added to every indefinite integral.
+Standard integrals include the integral of x to the n equals x to the n plus one divided by n plus one plus C.
+Substitution method simplifies integrals by substituting a part of the integrand with a new variable.
+Integration by parts uses the formula integral of u dv equals uv minus integral of v du.
+Partial fractions decompose a rational function into simpler fractions before integrating.
+The definite integral of f of x from a to b represents the net area between the curve and the x-axis.
+The Fundamental Theorem of Calculus connects differentiation and integration.
+The first part states that the derivative of the definite integral with variable upper limit is the integrand.
+The second part states that the definite integral equals the antiderivative evaluated at the limits.
+Properties of definite integrals include linearity reversal of limits and splitting over subintervals.
+
+## differential_equations
+A differential equation contains derivatives of an unknown function.
+The order of a differential equation is the order of the highest derivative present.
+The degree is the power of the highest-order derivative when the equation is polynomial in derivatives.
+A general solution contains arbitrary constants equal in number to the order of the equation.
+A particular solution satisfies specific initial or boundary conditions.
+A differential equation with separable variables can be solved by separating and integrating both sides.
+Homogeneous differential equations involve a function where replacing x and y by tx and ty leaves the equation unchanged.
+Linear first-order differential equations have the form dy by dx plus P of x times y equals Q of x.
+The integrating factor for a linear differential equation is e to the power of the integral of P of x dx.
+Differential equations model phenomena such as population growth radioactive decay and cooling.
+
+## vectors
+A vector is a quantity with both magnitude and direction.
+A scalar has only magnitude and no direction.
+The position vector of a point gives its location with respect to the origin.
+The magnitude of a vector is the length of the line segment representing it.
+Vector addition follows the parallelogram law or the triangle law.
+The dot product or scalar product of two vectors equals the product of their magnitudes and cosine of the angle between them.
+The dot product is zero when the vectors are perpendicular.
+The cross product or vector product produces a vector perpendicular to both operands.
+The magnitude of the cross product equals the product of magnitudes and the sine of the included angle.
+Unit vectors have magnitude one and are used to specify direction.
+The standard unit vectors i j and k point along the positive x y and z axes.
+The projection of one vector onto another is found using the dot product.
+Collinear vectors are parallel and one is a scalar multiple of the other.
+
+## three_d_geometry
+Three-dimensional geometry extends coordinate geometry to three mutually perpendicular axes x y and z.
+The direction cosines of a line are the cosines of the angles it makes with the positive coordinate axes.
+The direction cosines l m and n satisfy l squared plus m squared plus n squared equals one.
+The equation of a line in 3D can be expressed in vector form parametric form or Cartesian form.
+Two lines in 3D are coplanar if they intersect or are parallel.
+Skew lines are lines in 3D that are neither parallel nor intersecting.
+The angle between two lines is found using the dot product of their direction vectors.
+The equation of a plane can be written in vector form normal form or intercept form.
+The normal vector is perpendicular to the plane.
+The distance of a point from a plane is found using the perpendicular distance formula.
+The angle between two planes equals the angle between their normal vectors.
+
+## probability
+Probability is the measure of the likelihood of an event occurring.
+Conditional probability is the probability of event A given that event B has occurred.
+The multiplication rule states the probability of A intersection B equals probability of A times probability of B given A.
+Two events are independent if the occurrence of one does not affect the probability of the other.
+Bayes theorem relates conditional probabilities and is used for updating probability estimates.
+A random variable assigns a numerical value to each outcome of a random experiment.
+A discrete random variable takes countable distinct values.
+A continuous random variable takes any value in a given range.
+The probability distribution of a discrete variable lists all possible values and their probabilities.
+The expected value or mean is the weighted average of all possible values of the random variable.
+Variance measures the spread of a random variable around its mean.
+The Bernoulli trial has exactly two outcomes success and failure.
+The binomial distribution gives the probability of exactly r successes in n independent Bernoulli trials.

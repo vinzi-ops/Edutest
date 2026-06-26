@@ -1,0 +1,136 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 10 | Subject: Mathematics
+
+## real_numbers
+Real numbers include all rational and irrational numbers on the number line.
+The Fundamental Theorem of Arithmetic states that every composite number can be expressed as a product of primes in a unique way.
+The Euclidean Division Lemma states that for any two positive integers a and b there exist unique integers q and r such that a equals bq plus r where r is between 0 and b.
+The HCF of two numbers is the highest common factor that divides both numbers exactly.
+The LCM of two numbers is the least common multiple that is divisible by both numbers.
+The product of two positive integers equals the product of their HCF and LCM.
+A rational number can be expressed as p divided by q where p and q are integers and q is not zero.
+An irrational number cannot be expressed as a simple fraction and has non-terminating non-repeating decimals.
+The decimal expansion of a rational number is either terminating or non-terminating repeating.
+Euclid's Division Algorithm is used to find the HCF of two positive integers.
+The square root of 2 and the square root of 3 are classic examples of irrational numbers.
+Proof by contradiction is used to prove numbers like root 2 are irrational.
+
+## polynomials
+A polynomial is an algebraic expression consisting of variables and coefficients involving only non-negative integer powers.
+The degree of a polynomial is the highest power of the variable in the expression.
+A linear polynomial has degree one and its graph is a straight line.
+A quadratic polynomial has degree two and its graph is a parabola.
+A cubic polynomial has degree three.
+The zeros of a polynomial are the values of x for which the polynomial equals zero.
+Geometrically the zeros of a polynomial are the x-coordinates of the points where the graph intersects the x-axis.
+A linear polynomial has exactly one zero.
+A quadratic polynomial can have at most two zeros.
+For a quadratic polynomial the sum of zeros equals negative b divided by a and the product of zeros equals c divided by a.
+The Division Algorithm for polynomials states that if p of x and g of x are polynomials then p equals g times q plus r.
+A polynomial is fully factorised when it is expressed as a product of its linear factors.
+
+## linear_equations
+A pair of linear equations in two variables represents two straight lines in a plane.
+The general form of a linear equation is ax plus by plus c equals zero.
+Two lines can be intersecting parallel or coincident.
+Intersecting lines have exactly one solution called the consistent unique solution.
+Parallel lines have no solution and are called inconsistent.
+Coincident lines have infinitely many solutions and are called dependent.
+The graphical method solves linear equations by finding the point of intersection of two lines.
+The substitution method solves one equation for one variable and substitutes into the other.
+The elimination method adds or subtracts equations to eliminate one variable.
+The cross-multiplication method gives a direct formula for the solution of a pair of linear equations.
+If a1 divided by a2 does not equal b1 divided by b2 the system has a unique solution.
+Word problems involving ages distances and numbers can be solved using pairs of linear equations.
+
+## quadratic_equations
+A quadratic equation is an equation of the form ax squared plus bx plus c equals zero where a is not zero.
+The solutions of a quadratic equation are called its roots.
+The quadratic formula gives roots as negative b plus or minus square root of b squared minus 4ac all divided by 2a.
+The discriminant of a quadratic equation is D equals b squared minus 4ac.
+If D is greater than zero the equation has two distinct real roots.
+If D equals zero the equation has two equal real roots.
+If D is less than zero the equation has no real roots.
+Factorisation method splits the middle term to express the quadratic as a product of two linear factors.
+Completing the square converts the quadratic into a perfect square form to find roots.
+The sum of roots equals negative b divided by a and the product of roots equals c divided by a.
+Quadratic equations model real-life problems involving areas speeds and projectile motion.
+A quadratic polynomial and a quadratic equation are related since the roots of the equation are the zeros of the polynomial.
+
+## arithmetic_progressions
+An arithmetic progression is a sequence in which each term differs from the preceding term by a constant called the common difference.
+The general term of an AP is given by a sub n equals a plus n minus one times d.
+The first term is denoted a and the common difference is denoted d.
+If common difference d is positive the AP is increasing.
+If common difference d is negative the AP is decreasing.
+If common difference d is zero all terms are equal.
+The sum of the first n terms of an AP is S sub n equals n divided by 2 times 2a plus n minus 1 times d.
+Alternatively S sub n equals n divided by 2 times the sum of first and last terms.
+If three numbers are in AP then the middle term is the arithmetic mean of the other two.
+The nth term can be found using a sub n equals S sub n minus S sub n minus 1.
+Arithmetic progressions are used in real-life situations like savings installments and seating arrangements.
+
+## triangles
+Two triangles are similar if their corresponding angles are equal and corresponding sides are proportional.
+The Basic Proportionality Theorem states that a line parallel to one side of a triangle divides the other two sides proportionally.
+The converse of the Basic Proportionality Theorem is also true.
+AA criterion states that if two angles of one triangle equal two angles of another the triangles are similar.
+SAS similarity criterion states that if one angle is equal and the sides including it are proportional the triangles are similar.
+SSS similarity criterion states that if all three pairs of corresponding sides are proportional the triangles are similar.
+The ratio of areas of two similar triangles equals the square of the ratio of their corresponding sides.
+In a right triangle the square on the hypotenuse equals the sum of squares on the other two sides.
+This is the Pythagorean theorem attributed to Pythagoras.
+The converse of the Pythagorean theorem states that if the square of one side equals the sum of squares of the other two the angle opposite the first side is 90 degrees.
+The median of a triangle divides it into two triangles of equal area.
+
+## coordinate_geometry
+The Cartesian coordinate system locates points using two perpendicular axes x and y.
+The distance between two points x1 y1 and x2 y2 is the square root of x2 minus x1 squared plus y2 minus y1 squared.
+The midpoint of a line segment joining two points is the average of their x-coordinates and y-coordinates separately.
+The section formula gives the coordinates of the point dividing a line segment in a given ratio.
+If a point divides a segment internally in ratio m to n the coordinates are mx2 plus nx1 divided by m plus n and my2 plus ny1 divided by m plus n.
+The area of a triangle with vertices x1 y1 x2 y2 x3 y3 is half the absolute value of x1 times y2 minus y3 plus x2 times y3 minus y1 plus x3 times y1 minus y2.
+Three points are collinear if the area of the triangle formed by them is zero.
+The slope of a line is the tangent of the angle it makes with the positive x-axis.
+Parallel lines have equal slopes and perpendicular lines have slopes whose product is negative one.
+
+## trigonometry
+Trigonometry deals with the relationships between the sides and angles of right-angled triangles.
+Sine of an angle is the ratio of the opposite side to the hypotenuse.
+Cosine of an angle is the ratio of the adjacent side to the hypotenuse.
+Tangent of an angle is the ratio of the opposite side to the adjacent side.
+Cosecant secant and cotangent are the reciprocals of sine cosine and tangent respectively.
+The trigonometric ratios of 0 30 45 60 and 90 degrees are standard values to memorise.
+The identity sin squared theta plus cos squared theta equals one is the fundamental Pythagorean identity.
+One plus tan squared theta equals sec squared theta.
+One plus cot squared theta equals cosec squared theta.
+Complementary angles A and 90 minus A satisfy sin A equals cos of 90 minus A.
+Trigonometric ratios are used to find heights and distances in real-life applications.
+The angle of elevation is the angle formed when looking upward from the horizontal.
+The angle of depression is the angle formed when looking downward from the horizontal.
+
+## statistics
+Statistics is the branch of mathematics dealing with the collection organisation analysis and interpretation of data.
+The mean is the average value calculated by dividing the sum of observations by the number of observations.
+The median is the middle value of a data set arranged in ascending or descending order.
+The mode is the value that appears most frequently in a data set.
+Grouped data is organised into class intervals with corresponding frequencies.
+For grouped data the mean can be calculated using the direct method assumed mean method or step deviation method.
+The median class is the class interval containing the median value in grouped data.
+The modal class is the class interval with the highest frequency.
+A frequency distribution table organises raw data into classes and frequencies.
+A cumulative frequency curve or ogive is used to find the median graphically.
+The less than ogive and more than ogive intersect at the median point.
+
+## probability
+Probability measures the likelihood of an event occurring on a scale from 0 to 1.
+An experiment is an action with an observable outcome.
+The sample space is the set of all possible outcomes of an experiment.
+An event is a subset of the sample space.
+The probability of an event is the number of favourable outcomes divided by total outcomes assuming equally likely outcomes.
+A sure event has probability 1 and an impossible event has probability 0.
+The probability of an event not occurring equals one minus the probability of the event occurring.
+Complementary events are two mutually exclusive events whose probabilities sum to 1.
+Equally likely events are outcomes that have the same chance of occurring.
+The experimental probability is based on actual results from repeated trials.
+Theoretical probability is based on mathematical reasoning and assumed equally likely outcomes.

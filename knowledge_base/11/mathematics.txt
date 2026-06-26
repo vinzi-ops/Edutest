@@ -1,0 +1,106 @@
+#! Online Test Platform — Knowledge Base
+#! Standard: 11 | Subject: Mathematics
+
+## sets
+A set is a well-defined collection of distinct objects called elements.
+Sets are represented using the roster method listing all elements or the set-builder method describing properties.
+The empty set or null set has no elements and is denoted by the symbol phi or empty braces.
+A finite set has a countable number of elements while an infinite set has uncountable elements.
+Two sets are equal if they contain exactly the same elements.
+A subset A is said to be a subset of B if every element of A is also in B.
+The power set of a set S is the collection of all subsets of S.
+The union of two sets contains all elements that belong to either or both sets.
+The intersection of two sets contains only elements that belong to both sets.
+The difference A minus B contains elements that are in A but not in B.
+The complement of a set A contains all elements in the universal set that are not in A.
+De Morgan's laws state that the complement of a union equals the intersection of complements and vice versa.
+Venn diagrams are used to visually represent sets and their relationships.
+
+## relations_functions
+A relation from set A to set B is a subset of the Cartesian product A cross B.
+The domain of a relation is the set of first elements of all ordered pairs.
+The range of a relation is the set of second elements of all ordered pairs.
+A function is a special relation where each element of the domain has exactly one image in the codomain.
+The image of an element x under a function f is denoted f of x.
+A function is one-to-one or injective if different inputs always produce different outputs.
+A function is onto or surjective if every element in the codomain has at least one preimage.
+A bijective function is both injective and surjective and has an inverse function.
+Composite functions are formed by applying one function to the result of another.
+The inverse of a function f is denoted f inverse and reverses the mapping.
+Even functions satisfy f of negative x equals f of x and are symmetric about the y-axis.
+Odd functions satisfy f of negative x equals negative f of x and are symmetric about the origin.
+The domain of a function is the set of all valid input values for which the function is defined.
+
+## trigonometric_functions
+Trigonometric functions are defined for all real numbers using the unit circle.
+The sine function maps an angle to the y-coordinate of the corresponding point on the unit circle.
+The cosine function maps an angle to the x-coordinate of the corresponding point on the unit circle.
+The period of sine and cosine is 2 pi radians or 360 degrees.
+The period of the tangent function is pi radians or 180 degrees.
+Radians measure angles as the ratio of arc length to radius.
+One complete revolution equals 2 pi radians or 360 degrees.
+The principal value of inverse trigonometric functions lies within a specific restricted domain.
+The sum and difference formulae allow computation of trigonometric values for sums and differences of angles.
+The double angle formulae express trigonometric values of double angles in terms of single angle values.
+The product-to-sum formulae convert products of trig functions into sums or differences.
+Sine rule relates sides of a triangle to sines of opposite angles.
+Cosine rule relates the three sides of a triangle and the cosine of one angle.
+
+## complex_numbers
+A complex number is an expression of the form a plus ib where a and b are real numbers and i is the square root of negative one.
+The real part of a plus ib is a and the imaginary part is b.
+Two complex numbers are equal if their real parts are equal and their imaginary parts are equal.
+The sum of two complex numbers is found by adding real and imaginary parts separately.
+The product of two complex numbers uses the distributive law with i squared equal to negative one.
+The modulus of a complex number a plus ib is the square root of a squared plus b squared.
+The conjugate of a plus ib is a minus ib.
+The argument of a complex number is the angle it makes with the positive real axis.
+The polar form of a complex number is r times cosine theta plus i sine theta.
+De Moivre's theorem states that the nth power of cos theta plus i sin theta equals cos n theta plus i sin n theta.
+The Argand plane represents complex numbers geometrically with real and imaginary axes.
+
+## permutations_combinations
+The fundamental principle of counting states that if one operation can be done in m ways and another in n ways both can be done in m times n ways.
+A permutation is an arrangement of objects in a specific order.
+The number of permutations of n objects taken r at a time is n factorial divided by n minus r factorial.
+A combination is a selection of objects without regard to order.
+The number of combinations of n objects taken r at a time is n factorial divided by r factorial times n minus r factorial.
+The binomial coefficient n choose r denotes the number of combinations.
+The number of permutations of n objects with repetitions allowed is n to the power r.
+Circular permutations of n distinct objects in a circle equal n minus one factorial.
+The number of ways to arrange n objects with p identical ones and q identical others is n factorial divided by p factorial times q factorial.
+Combinations are used in probability to count favourable outcomes.
+
+## binomial_theorem
+The binomial theorem provides a formula for expanding expressions of the form a plus b raised to a positive integer power n.
+The general term in the expansion of a plus b to the power n is T sub r plus 1 equals n choose r times a to the n minus r times b to the r.
+The number of terms in the expansion of a plus b to the power n is n plus one.
+The binomial coefficients are symmetric meaning n choose r equals n choose n minus r.
+Pascal's triangle gives the binomial coefficients for successive powers.
+The middle term in the expansion exists when n is even and is the n divided by 2 plus one th term.
+The sum of all binomial coefficients in the expansion of one plus x to the n equals 2 to the n.
+
+## sequences_series
+A sequence is an ordered list of numbers following a definite rule.
+A series is the sum of the terms of a sequence.
+An arithmetic sequence has a constant difference between consecutive terms called the common difference.
+A geometric sequence has a constant ratio between consecutive terms called the common ratio.
+The nth term of an arithmetic sequence is a plus n minus one times d.
+The nth term of a geometric sequence is a times r to the power n minus one.
+The sum of the first n terms of a geometric series is a times r to the n minus one divided by r minus one when r is not equal to one.
+A geometric series converges to a divided by one minus r when the absolute value of r is less than one.
+Special series include the sum of first n natural numbers the sum of squares and the sum of cubes.
+The sum of first n natural numbers is n times n plus one divided by two.
+
+## limits_derivatives
+A limit describes the value a function approaches as the input approaches a given value.
+The limit of f of x as x approaches a is L if f of x gets arbitrarily close to L as x approaches a.
+A function is continuous at a point if the limit equals the function value at that point.
+The derivative of a function measures the rate of change of the function with respect to its variable.
+The derivative of f of x is defined as the limit of f of x plus h minus f of x divided by h as h approaches zero.
+The derivative of x to the power n is n times x to the power n minus one.
+The derivative of sin x is cos x and the derivative of cos x is negative sin x.
+The product rule states the derivative of u times v is u prime v plus u v prime.
+The quotient rule states the derivative of u divided by v is u prime v minus u v prime all divided by v squared.
+The chain rule is used to differentiate composite functions.
+A function is differentiable at a point if its derivative exists at that point.
