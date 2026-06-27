@@ -1,1 +1,24 @@
 .venv/
+# Python
+*.pyc
+*.pyo
+__pycache__/
+
+# Django — these get generated on the server, never commit them
+db.sqlite3
+staticfiles/
+media/
+*.log
+
+# Virtual environment
+.venv/
+venv/
+onlinetestvenv/
+env/
+
+# Sensitive
+.env
+
+# Windows
+Thumbs.db
+desktop.ini
