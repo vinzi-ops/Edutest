@@ -39,6 +39,8 @@ try:
 
     # Ensure required NLTK data packages are present.
     # Each package lives in a different subdirectory inside nltk_data.
+    # We catch both LookupError AND OSError because different NLTK
+    # versions raise different exceptions when data is missing.
     _NLTK_DATA = [
         ('punkt',                      'tokenizers/punkt'),
         ('punkt_tab',                  'tokenizers/punkt_tab'),
@@ -49,7 +51,7 @@ try:
     for _pkg, _path in _NLTK_DATA:
         try:
             nltk.data.find(_path)
-        except LookupError:
+        except (LookupError, OSError):
             try:
                 nltk.download(_pkg, quiet=True)
             except Exception:
